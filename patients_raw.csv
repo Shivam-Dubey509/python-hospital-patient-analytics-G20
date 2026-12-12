@@ -1,0 +1,634 @@
+patient_id,name,age,gender,visit_date,diagnosis,blood_pressure,blood_sugar
+PT-0203,Karan Sharma,37.0,female,16-Jun-25,fever (viral),108 / 87,112
+PT-0158,Meera Sharma,36.0,Male,09-Oct-25,T2DM,,312 mg/dl
+PT-0317,Amit Kulkarni,27.0,Male,29-Nov-25,ASTHMA ,120/79 mmHg,130mg/dL
+PT-0330,Rahul Gupta,51.0,Male,03-Jun-25,high blood pressure,153/103,
+PT-0199,Karan Mishra,23.0,FEMALE,11-Dec-25,ASTHMA ,BP: 105/77,104mg/dL
+PT-0206,Karan Singh,11.0,F,2025-01-10,Common Cold,118 / 73,120
+PT-0103,Amit More,56.0,F,11-Sep-25,Type 2 Diabetes,BP: 117/82,288 mg/dl
+PT-0146,Kavya Kulkarni,36.0,MALE,25/06/2025,ASTHMA ,124/65,109mg/dL
+PT-0289,Aarav Sharma,27.0,FEMALE,2025-10-27,Cold and Cough,137/74 mmHg,110
+PT-0138,Sneha Jadhav,30.0,,2025-04-13,High BP,BP: 180/91,98
+PT-0291,Vivaan Kulkarni,48.0,MALE,05-Jul-25,Diabetes,116/85 mmHg,sugar 180
+PT-0185,Vivaan Verma,16.0,male,2025-03-11,asthma,BP: 127/85,91
+PT-0029,Neha More,43.0,female,02/11/2025,type2 diabetes,,
+PT-0164,Vivaan More,30.0,Female,05-Sep-25,Viral Fever,132/70 mmHg,109
+PT-0295,Manish Verma,25.0,F,05-Jun-25,Type 2 Diabetes,114 / 69,sugar 208
+PT-0182,Meera Verma,31.0,FEMALE,20-Nov-25,Migraine,BP: 137/70,sugar 85
+PT-0131,Anaya Sharma,69.0,F,04/07/2025,Hypertension,153/106 mmHg,87 mg/dl
+PT-0046,Karan Shah,17.0,Male,2025-06-24,viral fever,104/74,107 mg/dl
+PT-0147,Divya Verma,58.0,Male,2025-01-03,Headache (migraine),122 / 74,81
+PT-0151,Karan Yadav,21.0,Male,2025-02-26,cold,104/88,sugar 132
+PT-0259,Aditya Khan,61.0,MALE,30-Sep-25,Cold and Cough,BP: 121/73,126 mg/dl
+PT-0064,Amit Kulkarni,27.0,FEMALE,18-Aug-25,Fever,107/69,sugar 100
+PT-0330,Rahul Gupta,51.0,M,22-Jun-25,high blood pressure,161/88 mmHg,sugar 117
+PT-0141,Meera Patil,58.0,MALE,16/05/2025,Diabetes,116/71 mmHg,227
+PT-0221,Anaya Khan,51.0,Male,28/01/2025,Common Cold,121/87,94
+PT-0042,Vivaan Nair,34.0,M,01/09/2025,Gastritis,121/87,107mg/dL
+PT-0080,Sneha Kulkarni,51.0,Male,18/03/2025,gastritis,121/74,88mg/dL
+PT-0110,Anaya Verma,32.0,F,14-Feb-25,Diabetes,BP: 122/78,185mg/dL
+PT-0249,Anaya Nair,53.0,Female,10-Sep-25,Gastritis,109 / 86,sugar 103
+PT-0075,Anaya Shah,63.0,M,26-Jun-25,Hypertension,,93
+PT-0325,Manish Dubey,65.0,M,14/04/2025,Anaemia,101/67 mmHg,128
+PT-0193,Karan Patil,48.0,Male,2025-06-11,Hypertension,140/106 mmHg,114 mg/dl
+PT-0128,Kavya Gupta,64.0,Female,10-Nov-25,type2 diabetes,106 / 80,234 mg/dl
+PT-0238,Pooja Verma,41.0,FEMALE,2025-05-13,anemia,122 / 82,75mg/dL
+PT-0339,Meera Yadav,7.0,M,2025-01-06,Fever,120 / 77,
+PT-0310,Amit Gupta,39.0,Male,2025-11-04,gastritis,112 / 65,sugar 126
+PT-0185,Vivaan Verma,16.0,M,04-Jan-25,Asthma,124 / 85,sugar 119
+PT-0322,Arjun Mishra,45.0,female,14-Nov-25,High BP,168/95 mmHg,132mg/dL
+PT-0128,Kavya Gupta,64.0,female,24/12/2025,diabetes mellitus type-2,BP: 105/87,264 mg/dl
+PT-0338,Kavya Mishra,23.0,Male,2025-09-11,ASTHMA ,114/69 mmHg,101
+PT-0164,Vivaan More,30.0,Female,07-Mar-25,Viral Fever,111/70,99 mg/dl
+PT-0107,Neha Gupta,40.0,FEMALE,2025-09-30,Gastritis,110/79 mmHg,75
+PT-0204,Aarav Khan,39.0,Female,2025-11-26,fever (viral),BP: 124/72,80
+PT-0241,Arjun Jadhav,10.0,female,01-Mar-25,Common Cold,117/78,106mg/dL
+PT-0188,Meera Dubey,61.0,MALE,2025-10-01,HTN,BP: 177/110,87 mg/dl
+PT-0219,Aditya Shah,47.0,M,15/05/2025,type2 diabetes,127 / 87,184
+PT-0216,Riya Jadhav,41.0,FEMALE,2025-09-29,Viral Fever,118/84,108mg/dL
+PT-0299,Kavya Verma,17.0,female,04/03/2025,viral fever,BP: 104/80,86 mg/dl
+PT-0182,Meera Verma,31.0,female,2025-10-16,Migraine,128/84 mmHg,130
+PT-0058,Pooja Dubey,47.0,FEMALE,03/09/2025,type2 diabetes,BP: 104/69,314 mg/dl
+PT-0122,Meera Singh,57.0,MALE,2025-06-05,diabetes mellitus type-2,136/78 mmHg,277 mg/dl
+PT-0058,Pooja Dubey,47.0,FEMALE,13-Nov-25,type2 diabetes,122 / 69,183
+PT-0155,Divya Singh,27.0,MALE,22/03/2025,viral fever,BP: 104/80,sugar 90
+PT-0236,Rahul Khan,73.0,F,14/07/2025,URTI,BP: 108/68,96
+PT-0197,Aditya Dubey,47.0,MALE,01/05/2025,diabetes mellitus type-2,109 / 88,271 mg/dl
+PT-0180,Rahul Nair,52.0,male,30-Jul-25,Hypertension,165/106 mmHg,105mg/dL
+PT-0135,Aditya Verma,41.0,Female,2025-06-19,high blood pressure,152/96,sugar 96
+PT-0265,Neha Shah,72.0,FEMALE,2025-08-15,T2DM,131/67 mmHg,198mg/dL
+PT-0225,Sneha Yadav,34.0,female,17/11/2025,Asthma,135 / 73,sugar 84
+PT-0088,Isha Yadav,13.0,Male,23-Jul-25,high blood pressure,BP: 178/102,99mg/dL
+PT-0125,Kavya Verma,70.0,Male,2025-09-05,HTN,BP: 172/95,133 mg/dl
+PT-0060,Karan Dubey,33.0,Male,2025-03-28,Bronchial Asthma,136/66,80 mg/dl
+PT-0133,Arjun Yadav,41.0,Male,2025-10-04,URTI,111 / 70,126mg/dL
+PT-0255,Riya Dubey,89.0,Male,12-Feb-25,Hypertension,152 / 93,sugar 114
+PT-0344,Arjun Shah,44.0,Female,2025-11-29,type2 diabetes,108/80 mmHg,183 mg/dl
+PT-0251,Arjun Gupta,45.0,FEMALE,23-Mar-25,viral fever,111 / 80,87
+PT-0157,Aditya Sharma,49.0,,15/10/2025,Fever,103/72 mmHg,96
+PT-0318,Pooja Jadhav,59.0,F,12/04/2025,High BP,146/97 mmHg,135mg/dL
+PT-0064,Amit Kulkarni,27.0,,2025-07-26,pyrexia,BP: 135/71,
+PT-0264,Neha Mishra,44.0,F,07/08/2025,High BP,141/86,sugar 79
+PT-0217,Isha Yadav,50.0,F,31-Jul-25,Diabetes,103/74,231mg/dL
+PT-0226,Sneha Gupta,84.0,Male,04-Dec-25,cold & cough,137 / 82,130mg/dL
+PT-0195,Meera Singh,1.0,MALE,2025-07-21,cold,129/75,75mg/dL
+PT-0089,Sneha Mishra,56.0,male,25-Mar-25,Common Cold,BP: 138/84,130
+PT-0268,Neha Mishra,47.0,MALE,14/04/2025,Common Cold,136 / 82,95mg/dL
+PT-0125,Kavya Verma,70.0,M,24/05/2025,hypertension ,157 / 109,85 mg/dl
+PT-0266,Kavya Khan,54.0,male,02/02/2025,hypertension ,163/85,96 mg/dl
+PT-0173,Karan Verma,35.0,Female,2025-06-10,Diabetes,117 / 76,234
+PT-0080,Sneha Kulkarni,51.0,M,23-Feb-25,gastritis,103/73 mmHg,118 mg/dl
+PT-0197,Aditya Dubey,47.0,M,22/07/2025,Type 2 Diabetes,110 / 66,215
+PT-0067,Anaya Singh,65.0,FEMALE,10-Nov-25,Hypertension,180 / 89,sugar 110
+PT-0007,Aarav Patil,,male,28-Jan-25,HTN,175/109 mmHg,81 mg/dl
+PT-0336,Neha Yadav,42.0,,09-Apr-25,HTN,146/101,126 mg/dl
+PT-0034,Neha Patil,42.0,M,13-Nov-25,Asthma,117/79 mmHg,106
+PT-0132,Manish Dubey,,F,31/08/2025,high blood pressure,BP: 165/100,80
+PT-0088,Isha Yadav,13.0,male,2025-08-16,Anaemia,127/72,96
+PT-0275,Aarav Jadhav,46.0,Male,2025-11-18,Diabetes,133 / 80,301
+PT-0335,Aarav Khan,42.0,female,10-Apr-25,Diabetes,108/74 mmHg,sugar 256
+PT-0083,Sneha Mishra,50.0,female,2025-11-25,viral fever,134 / 80,133 mg/dl
+PT-0298,Anaya Yadav,24.0,MALE,2025-04-21,asthma,BP: 126/68,82
+PT-0002,Karan Verma,65.0,Male,01-Oct-25,type2 diabetes,BP: 107/70,177 mg/dl
+PT-0077,Karan Yadav,69.0,MALE,02-Jun-25,fever (viral),114/72 mmHg,97mg/dL
+PT-0346,Sneha More,37.0,female,2025-12-08,pyrexia,126 / 77,132
+PT-0119,Amit Verma,67.0,M,25-May-25,Hypertension,167/89 mmHg,
+PT-0192,Anaya Singh,76.0,M,29/06/2025,Cold and Cough,104 / 82,sugar 105
+PT-0280,Aditya Mishra,83.0,female,18/10/2025,hypertension ,158/110,87
+PT-0341,Pooja Jadhav,33.0,F,22-Nov-25,Iron deficiency anaemia,BP: 116/72,121
+BAD-ID,Vivaan Mishra,35.0,M,03/09/2025,fever (viral),BP: 104/67,113mg/dL
+PT-0009,Amit Nair,10.0,male,23-Aug-25,Common Cold,110 / 72,110 mg/dl
+PT-0113,Meera Verma,30.0,M,11/08/2025,cold & cough,107 / 65,119 mg/dl
+PT-0027,Anaya Gupta,38.0,M,2025-01-09,URTI,133/68,105
+PT-0234,Divya Verma,59.0,F,15-Aug-25,hypertension ,BP: 135/92,114mg/dL
+PT-0080,Sneha Kulkarni,51.0,MALE,30-Jan-25,gastritis,BP: 124/72,sugar 88
+PT-0326,Rohan Dubey,30.0,female,2025-01-03,ASTHMA ,120 / 88,88 mg/dl
+PT-0139,Rahul Verma,59.0,MALE,01-Nov-25,pyrexia,122 / 76,sugar 128
+PT-0213,Isha Nair,54.0,FEMALE,12-Dec-25,Gastritis,123/82 mmHg,sugar 127
+PT-0109,Amit Kulkarni,10.0,M,30/03/2025,Bronchial Asthma,119/69 mmHg,124mg/dL
+PT-0350,Aarav Patil,46.0,female,30/01/2025,Type 2 Diabetes,120/69 mmHg,sugar 232
+PT-0226,Sneha Gupta,84.0,Male,24/09/2025,asthma,136/69 mmHg,sugar 94
+PT-0032,Vivaan Sharma,28.0,male,2025-04-25,Fever,136/72 mmHg,129 mg/dl
+PT-0270,Kavya Shah,42.0,Male,09-Nov-25,fever (viral),BP: 105/85,97
+PT-0307,Amit Mishra,5.0,male,2025-04-16,pyrexia,119/76 mmHg,87
+PT-0016,Sneha Dubey,26.0,FEMALE,2025-09-24,high blood pressure,137/95 mmHg,120
+PT-0064,Amit Kulkarni,27.0,female,2025-10-14,viral fever,138/81 mmHg,107 mg/dl
+PT-0094,Neha Verma,72.0,MALE,27/11/2025,high blood pressure,141/85,91mg/dL
+PT-0030,Isha Nair,18.0,M,2025-11-03,fever (viral),BP: 106/88,126mg/dL
+PT-0321,Karan Khan,33.0,male,15/04/2025,Cold and Cough,108/82,112mg/dL
+PT-0330,Rahul Gupta,51.0,male,20-Aug-25,Hypertension,167/85,122
+PT-0111,Pooja Patil,36.0,Male,07/01/2025,Headache (migraine),126 / 76,
+PT-0279,Rahul Kulkarni,29.0,MALE,11-Mar-25,Viral Fever,123 / 76,116 mg/dl
+PT-0012,Meera Gupta,43.0,male,11-Dec-25,Asthma,111/80 mmHg,sugar 133
+PT-0228,Arjun Yadav,11.0,MALE,03-May-25,migraine,125/84,108 mg/dl
+PT-0331,Riya Verma,38.0,FEMALE,09-Sep-25,cold,BP: 131/74,119
+PT-0319,Rahul Patil,53.0,FEMALE,2025-08-21,HTN,180 / 91,sugar 135
+PT-0027,Anaya Gupta,38.0,M,10/03/2025,cold,114/84,sugar 121
+PT-0024,Karan Yadav,41.0,FEMALE,21-Mar-25,URTI,BP: 117/66,88
+PT-0195,Meera Singh,1.0,male,21/09/2025,pyrexia,BP: 116/70,sugar 90
+PT-0337,Manish More,28.0,M,2025-09-02,Iron deficiency anaemia,106/82,107 mg/dl
+PT-0340,Pooja Kulkarni,32.0,MALE,2025-11-25,Cold and Cough,BP: 105/66,
+PT-0170,Riya Nair,40.0,M,18/12/2025,migraine,124/77,105mg/dL
+PT-0152,Rahul Jadhav,36.0,female,2025-04-18,Type 2 Diabetes,125/77 mmHg,219
+PT-0233,Riya More,37.0,M,10/05/2025,ASTHMA ,,113
+PT-0276,Neha Verma,,F,2025-07-13,high blood pressure,167/86 mmHg,108
+PT-0197,Aditya Dubey,47.0,MALE,06/06/2025,diabetes mellitus type-2,BP: 133/82,sugar 274
+PT-0032,Vivaan Sharma,28.0,male,12-Jun-25,Fever,121/76,86mg/dL
+PT-0286,Pooja Shah,56.0,FEMALE,21/10/2025,Viral Fever,130 / 66,118 mg/dl
+PT-0246,Aarav Patil,31.0,,05/07/2025,viral fever,BP: 114/69,sugar 133
+PT-0298,Anaya Yadav,24.0,MALE,18/02/2025,asthma,128/86,sugar 86
+PT-0057,Karan Singh,31.0,FEMALE,2025-12-07,Cold and Cough,,104mg/dL
+PT-0277,Kavya Yadav,50.0,male,2025-12-09,Diabetes,136/88,266
+PT-0328,Kavya Gupta,27.0,F,05/11/2025,cold,112/80 mmHg,131
+PT-0326,Rohan Dubey,30.0,female,2025-02-22,Asthma,135/84 mmHg,80
+PT-0013,Pooja Kulkarni,,M,2025-07-29,anemia,126/87 mmHg,93
+PT-0327,Aditya Patil,78.0,Male,17/04/2025,high blood pressure,153 / 105,sugar 82
+PT-0239,Aarav Shah,64.0,female,28/02/2025,high blood pressure,171/104,128mg/dL
+PT-0269,Rohan Verma,25.0,male,26/08/2025,ASTHMA ,108 / 71,sugar 115
+PT-0339,Meera Yadav,7.0,M,2025-01-06,Fever,120 / 77,
+PT-0116,Riya Verma,27.0,MALE,2025-01-19,Fever,BP: 115/78,92 mg/dl
+PT-0342,Kavya Kulkarni,60.0,male,2025-07-24,type2 diabetes,136 / 87,sugar 239
+PT-0251,Arjun Gupta,45.0,Female,2025-05-22,Type 2 Diabetes,104/85,186
+PT-0151,Karan Yadav,21.0,male,10/04/2025,URTI,103 / 68,130 mg/dl
+PT-0002,Karan Verma,65.0,Male,2025-08-01,Diabetes,107 / 83,sugar 269
+PT-0340,Pooja Kulkarni,32.0,MALE,2025-11-25,Cold and Cough,BP: 105/66,
+PT-0345,Manish Dubey,45.0,female,2025-04-20,HTN,166/85,sugar 110
+PT-0048,Arjun More,23.0,Male,21-Apr-25,ASTHMA ,107 / 74,94 mg/dl
+PT-0129,Rahul More,51.0,M,16/04/2025,Hypertension,155/93,sugar 79
+PT-0332,Kavya Gupta,30.0,Male,2025-08-12,acidity,129/69 mmHg,102 mg/dl
+PT-0134,Anaya Verma,43.0,male,30/12/2025,T2DM,124/85 mmHg,296
+PT-0267,Manish Dubey,72.0,F,2025-08-30,HTN,135/90,sugar 132
+PT-0021,Vivaan Gupta,45.0,female,30-Jun-25,Cold and Cough,118/65 mmHg,92 mg/dl
+PT-0230,Pooja Jadhav,32.0,Male,27/10/2025,URTI,120/79,86
+PT-0005,Meera Patil,34.0,MALE,2025-06-23,Hypertension,153/92 mmHg,119mg/dL
+PT-0287,Neha Verma,41.0,M,03-Oct-25,URTI,BP: 112/80,113 mg/dl
+PT-0017,Kavya Khan,56.0,Male,2025-12-02,Diabetes,116/75 mmHg,316 mg/dl
+PT-0120,Karan Shah,33.0,female,03-Mar-25,pyrexia,BP: 102/71,84 mg/dl
+PT-0208,Kavya Mishra,66.0,Male,15-Aug-25,Type 2 Diabetes,112/79,283mg/dL
+PT-0207,Rahul Mishra,63.0,female,13/09/2025,Hypertension,156 / 87,sugar 78
+PT-0183,Amit Jadhav,45.0,MALE,2025-04-14,Asthma,111/80,131 mg/dl
+PT-0014,Karan Yadav,47.0,MALE,05-Jul-25,fever (viral),BP: 103/71,110mg/dL
+PT-0178,Arjun Yadav,42.0,female,24-Sep-25,anemia,137 / 82,99
+PT-0189,Neha Nair,27.0,Male,2025-12-02,Fever,125/76 mmHg,100mg/dL
+PT-0322,Arjun Mishra,45.0,Female,2025-08-28,High BP,180/101 mmHg,sugar 84
+PT-0157,Aditya Sharma,49.0,Female,2025-12-14,T2DM,BP: 122/85,sugar 290
+PT-0302,Riya Mishra,39.0,M,2025-09-13,Diabetes,BP: 138/86,sugar 189
+PT-0291,Vivaan Kulkarni,48.0,M,22/09/2025,diabetes mellitus type-2,137 / 66,231
+BAD-ID,Vivaan Yadav,10.0,female,2025-06-04,viral fever,105/79,126
+PT-0052,Karan Patil,44.0,MALE,09-May-25,high blood pressure,159 / 95,
+PT-0037,Karan Kulkarni,29.0,MALE,13-Nov-25,High BP,140/98,90
+PT-0306,Rahul Shah,67.0,FEMALE,28/10/2025,Type 2 Diabetes,130/83,231
+PT-0223,Kavya Nair,70.0,F,14/07/2025,Acid Reflux,138/82,86mg/dL
+PT-0114,Pooja Sharma,1.0,female,30-Jun-25,pyrexia,104/80 mmHg,sugar 107
+PT-0243,Karan Khan,47.0,F,22-Jun-25,T2DM,BP: 101/83,313mg/dL
+PT-0254,Aditya Jadhav,23.0,F,25/06/2025,URTI,BP: 132/80,sugar 101
+PT-0109,Amit Kulkarni,10.0,M,01-May-25,Asthma,BP: 110/79,121mg/dL
+PT-0133,Arjun Yadav,41.0,,18-Jul-25,viral fever,130/74,100 mg/dl
+PT-0274,Meera More,58.0,Female,11/07/2025,HTN,,sugar 87
+PT-0220,Pooja Shah,52.0,female,14-Dec-25,URTI,109/79,134mg/dL
+PT-0021,Vivaan Gupta,45.0,Female,09-Nov-25,Common Cold,102/74 mmHg,sugar 77
+PT-0266,Kavya Khan,54.0,M,31/03/2025,Hypertension,148/110 mmHg,135mg/dL
+PT-0222,Meera More,71.0,MALE,05-May-25,type2 diabetes,102 / 73,sugar 165
+PT-0187,Sneha Kulkarni,46.0,M,2025-11-22,HTN,165/104 mmHg,80 mg/dl
+PT-0097,Divya More,63.0,Female,2025-07-27,high blood pressure,160 / 85,103
+PT-0159,Arjun Sharma,16.0,FEMALE,25-Jan-25,fever (viral),132 / 70,121mg/dL
+PT-0149,Sneha Gupta,5.0,M,24/08/2025,Iron deficiency anaemia,116/82,113 mg/dl
+PT-0228,Arjun Yadav,11.0,M,2025-07-13,Headache (migraine),134/77,110
+PT-0152,Rahul Jadhav,36.0,F,2025-03-01,viral fever,BP: 110/75,132
+PT-0144,Aarav Patil,9.0,M,13/10/2025,viral fever,116 / 88,sugar 135
+PT-0031,Aditya Dubey,69.0,MALE,07-Dec-25,Type 2 Diabetes,BP: 118/84,240 mg/dl
+PT-0239,Aarav Shah,64.0,female,07/04/2025,high blood pressure,165/110,116mg/dL
+PT-0043,Sneha Mishra,43.0,MALE,25/05/2025,High BP,178/104,sugar 125
+PT-0246,Aarav Patil,31.0,Female,09-Jun-25,pyrexia,105 / 79,80
+PT-0134,Anaya Verma,43.0,MALE,2025-11-10,diabetes mellitus type-2,136/83,177 mg/dl
+PT-0053,Aditya Nair,,female,05/11/2025,Hypertension,BP: 140/95,94
+PT-0093,Isha More,27.0,Female,13/03/2025,viral fever,127/77,103
+PT-0164,Vivaan More,30.0,female,2025-05-14,viral fever,137/73,96
+PT-0095,Riya Verma,9.0,male,17/08/2025,Cold and Cough,129/71 mmHg,97
+PT-0030,Isha Nair,18.0,M,21/08/2025,fever (viral),BP: 120/86,98mg/dL
+PT-0231,Sneha Yadav,64.0,Male,21-Dec-25,Gastritis,105/68 mmHg,sugar 115
+PT-0316,Karan Yadav,53.0,female,2025-05-11,diabetes mellitus type-2,119 / 71,sugar 262
+PT-0254,Aditya Jadhav,23.0,F,15-Aug-25,cold,BP: 119/88,78
+PT-0038,Isha Singh,,Male,2025-06-08,hypertension ,175 / 88,sugar 132
+PT-0156,Aditya Jadhav,44.0,MALE,2025-07-13,Type 2 Diabetes,129/79 mmHg,172
+PT-0227,Aarav Singh,66.0,Female,16/03/2025,Common Cold,135/82,sugar 86
+PT-0134,Anaya Verma,43.0,MALE,13-Oct-25,T2DM,117/81 mmHg,153
+PT-0282,Sneha Shah,26.0,male,09/10/2025,pyrexia,133/82 mmHg,sugar 104
+PT-0245,Meera Khan,,Female,2025-08-10,migraine,103/68 mmHg,78 mg/dl
+PT-0070,Vivaan Gupta,,F,30-Aug-25,diabetes mellitus type-2,100 / 82,
+PT-0188,Meera Dubey,61.0,MALE,16-Jul-25,hypertension ,153/107,135mg/dL
+PT-0052,Karan Patil,44.0,male,22/01/2025,hypertension ,160/102 mmHg,91 mg/dl
+PT-0121,Divya Verma,30.0,FEMALE,31/03/2025,Iron deficiency anaemia,135/72,
+PT-0107,Neha Gupta,40.0,female,2025-11-08,acidity,BP: 105/85,91 mg/dl
+PT-0217,Isha Yadav,50.0,FEMALE,2025-06-18,Type 2 Diabetes,121/76 mmHg,256 mg/dl
+PT-0098,Vivaan Yadav,67.0,M,02-Feb-25,diabetes mellitus type-2,123 / 75,267 mg/dl
+PT-0292,Kavya Shah,85.0,male,2025-08-03,Fever,118/81,107mg/dL
+PT-0285,Arjun Patil,61.0,Male,26/06/2025,high blood pressure,BP: 169/90,82 mg/dl
+PT-0311,Meera Kulkarni,53.0,male,20/05/2025,pyrexia,111/85,121
+PT-0262,Arjun Shah,34.0,Male,06/11/2025,asthma,107 / 87,sugar 91
+PT-0068,Sneha Yadav,57.0,FEMALE,24/11/2025,Fever,109/74,93 mg/dl
+PT-0069,Kavya Nair,18.0,male,2025-10-03,Migraine,137 / 72,78mg/dL
+PT-0264,Neha Mishra,44.0,FEMALE,2025-12-26,Iron deficiency anaemia,BP: 134/76,sugar 118
+PT-0172,Amit Khan,33.0,M,2025-11-14,T2DM,BP: 131/79,sugar 307
+PT-0251,Arjun Gupta,45.0,Female,30-Jul-25,Diabetes,129/87 mmHg,309mg/dL
+PT-0340,Pooja Kulkarni,32.0,Male,28-Sep-25,Acid Reflux,128 / 85,131
+PT-0079,Neha Gupta,82.0,MALE,2025-08-07,High BP,176/106 mmHg,sugar 125
+PT-0082,Karan Mishra,1.0,FEMALE,14/09/2025,viral fever,112 / 75,99mg/dL
+PT-0084,Anaya More,,Male,24-Dec-25,Diabetes,123/66 mmHg,318
+PT-0309,Rahul Nair,46.0,FEMALE,19/03/2025,Cold and Cough,,129
+PT-0163,Riya Mishra,44.0,Female,12-Dec-25,hypertension ,BP: 159/92,119 mg/dl
+PT-0091,Arjun Kulkarni,57.0,Male,11/09/2025,Hypertension,143/94,135
+PT-0316,Karan Yadav,53.0,F,16/07/2025,Type 2 Diabetes,131/80 mmHg,235
+PT-0066,Riya More,33.0,FEMALE,2025-07-25,HTN,137/103,87 mg/dl
+PT-0089,Sneha Mishra,56.0,male,2025-02-26,viral fever,105/70 mmHg,103
+PT-0085,Neha More,53.0,Female,10-Jul-25,type2 diabetes,BP: 116/76,251 mg/dl
+PT-0215,Kavya Singh,9.0,male,03-Apr-25,viral fever,134/84 mmHg,sugar 134
+PT-0294,Manish Kulkarni,50.0,FEMALE,2025-05-31,Hypertension,143/85 mmHg,sugar 97
+PT-0306,Rahul Shah,67.0,female,2025-07-30,diabetes mellitus type-2,BP: 115/72,301 mg/dl
+PT-0145,Pooja Singh,1.0,MALE,2025-06-06,acidity,111/67 mmHg,96mg/dL
+PT-0016,Sneha Dubey,26.0,Female,26/11/2025,Common Cold,BP: 108/81,130 mg/dl
+PT-0211,Rohan Mishra,36.0,Female,2025-05-25,asthma,BP: 128/74,sugar 109
+PT-0125,Kavya Verma,70.0,,08/07/2025,hypertension ,138 / 109,111
+PT-0171,Vivaan Gupta,54.0,F,2025-06-16,hypertension ,138/109 mmHg,116 mg/dl
+PT-0011,Aditya Dubey,60.0,female,28-Aug-25,Diabetes,117/81 mmHg,262 mg/dl
+PT-0282,Sneha Shah,26.0,M,04/08/2025,viral fever,104 / 65,sugar 128
+PT-0066,Riya More,33.0,FEMALE,20/06/2025,hypertension ,171/92,112
+PT-0218,Riya Khan,42.0,MALE,11-Dec-25,pyrexia,132 / 67,sugar 102
+PT-0001,Anaya Sharma,48.0,male,17/06/2025,URTI,BP: 117/78,128 mg/dl
+PT-0184,Rohan Khan,42.0,MALE,04-Oct-25,Acid Reflux,123/66 mmHg,89
+PT-0204,Aarav Khan,39.0,,02/09/2025,pyrexia,BP: 114/65,87
+PT-0145,Pooja Singh,1.0,MALE,10-Apr-25,acidity,126 / 66,83mg/dL
+PT-0342,Kavya Kulkarni,60.0,Male,12-Sep-25,Diabetes,133 / 88,sugar 176
+PT-0305,Rohan Yadav,10.0,,2025-01-15,Bronchial Asthma,122/88,sugar 123
+PT-0238,Pooja Verma,41.0,female,2025-04-03,Hypertension,142/85 mmHg,115 mg/dl
+PT-0306,Rahul Shah,67.0,female,2025-08-21,T2DM,BP: 110/65,159
+PT-0002,Karan Verma,65.0,MALE,23/11/2025,diabetes mellitus type-2,104 / 83,sugar 176
+PT-0160,Riya Nair,23.0,Female,16/07/2025,fever (viral),121/74 mmHg,126mg/dL
+PT-0047,Meera Verma,67.0,male,2025-05-22,fever (viral),105 / 76,sugar 76
+PT-0015,Aarav Yadav,32.0,MALE,2025-06-09,viral fever,107/79,116mg/dL
+PT-0122,Meera Singh,57.0,M,2025-05-17,diabetes mellitus type-2,128/69,234 mg/dl
+PT-0307,Amit Mishra,5.0,male,03/06/2025,Asthma,136/81 mmHg,102mg/dL
+PT-0103,Amit More,56.0,F,11-Sep-25,Type 2 Diabetes,BP: 117/82,288 mg/dl
+PT-0084,Anaya More,51.0,M,2025-12-09,Diabetes,108 / 85,167mg/dL
+PT-0008,Aditya Verma,56.0,F,05/04/2025,high blood pressure,142/87 mmHg,106 mg/dl
+PT-0099,Meera Yadav,1.0,F,09/11/2025,Cold and Cough,129 / 84,sugar 127
+PT-0051,Arjun Gupta,33.0,MALE,23-Jun-25,high blood pressure,175 / 90,79
+PT-0092,Aarav Patil,18.0,Female,21-Jul-25,cold,111/86,135
+PT-0339,Meera Yadav,7.0,Male,11-Mar-25,Common Cold,133/74 mmHg,sugar 100
+PT-0033,Pooja Yadav,61.0,MALE,29/09/2025,Cold and Cough,BP: 110/76,sugar 121
+PT-0313,Divya Kulkarni,54.0,F,2025-04-25,cold & cough,117/79 mmHg,91 mg/dl
+PT-0091,Arjun Kulkarni,57.0,MALE,15/12/2025,HTN,BP: 160/95,122
+PT-0174,Arjun Verma,21.0,F,25/02/2025,viral fever,BP: 134/71,121 mg/dl
+PT-0021,Vivaan Gupta,45.0,female,09/12/2025,URTI,111 / 71,sugar 125
+PT-0210,Vivaan Dubey,24.0,Male,15-Nov-25,cold,106/69 mmHg,sugar 89
+PT-0047,Meera Verma,67.0,Male,16/03/2025,Viral Fever,BP: 114/79,134 mg/dl
+PT-0216,Riya Jadhav,41.0,Female,2025-11-20,Fever,BP: 101/87,133mg/dL
+BAD-ID,Aarav Yadav,32.0,Male,2025-10-27,Fever,BP: 126/75,127 mg/dl
+PT-0171,Vivaan Gupta,54.0,F,06/08/2025,Hypertension,147/108 mmHg,sugar 135
+PT-0338,Kavya Mishra,23.0,male,13-Jul-25,asthma,BP: 105/73,120
+PT-0257,Amit Yadav,51.0,male,2025-12-11,High BP,142 / 86,104
+PT-0193,Karan Patil,48.0,Male,13-Apr-25,HTN,151 / 91,87mg/dL
+PT-0050,Riya Yadav,10.0,M,06-Apr-25,Bronchial Asthma,104/81,99
+PT-0036,Anaya Gupta,49.0,male,11/05/2025,Hypertension,135/100 mmHg,86mg/dL
+PT-0345,Manish Dubey,45.0,female,12-May-25,fever (viral),121/77 mmHg,128mg/dL
+PT-0077,Karan Yadav,69.0,M,2025-10-19,Viral Fever,125 / 79,109mg/dL
+PT-0065,Vivaan Yadav,50.0,Female,21/09/2025,type2 diabetes,120/70 mmHg,sugar 307
+PT-0110,Anaya Verma,32.0,Female,04-Apr-25,Headache (migraine),BP: 138/88,124 mg/dl
+PT-0316,Karan Yadav,53.0,Female,11-Aug-25,T2DM,BP: 132/67,sugar 257
+PT-0022,Anaya Khan,51.0,female,2025-07-15,URTI,100/73,sugar 104
+PT-0232,Anaya Gupta,12.0,Female,19/09/2025,pyrexia,124 / 66,sugar 133
+PT-0213,Isha Nair,54.0,female,2025-09-27,Fever,114/84,75mg/dL
+PT-0164,Vivaan More,30.0,female,16-Jun-25,Viral Fever,BP: 119/80,sugar 79
+PT-0073,Karan Mishra,62.0,F,07-Oct-25,Diabetes,BP: 133/87,169 mg/dl
+BAD-ID,Rohan Verma,56.0,FEMALE,15/10/2025,Diabetes,107 / 88,sugar 181
+BAD-ID,Divya Verma,40.0,Male,17-Aug-25,T2DM,131/78 mmHg,165 mg/dl
+PT-0057,Karan Singh,31.0,female,06/11/2025,viral fever,111 / 76,82mg/dL
+PT-0072,Rahul Mishra,20.0,female,16/04/2025,pyrexia,112/70 mmHg,127
+PT-0338,Kavya Mishra,23.0,Male,2025-05-17,asthma,128/78,90
+PT-0127,Kavya Khan,21.0,MALE,12-Aug-25,Bronchial Asthma,BP: 111/87,89mg/dL
+PT-0102,Sneha Jadhav,21.0,Female,2025-09-06,ASTHMA ,135/81 mmHg,101
+PT-0216,Riya Jadhav,41.0,female,31-Jul-25,viral fever,136 / 82,sugar 99
+PT-0344,Arjun Shah,44.0,FEMALE,23/09/2025,type2 diabetes,,262
+PT-0338,Kavya Mishra,,male,22-Mar-25,ASTHMA ,132/80,sugar 84
+PT-0061,Kavya Nair,44.0,FEMALE,19/12/2025,fever (viral),BP: 129/71,113mg/dL
+PT-0047,Meera Verma,67.0,Male,2025-06-17,Common Cold,118 / 80,123
+PT-0212,Riya More,33.0,F,17-Mar-25,Type 2 Diabetes,102 / 69,158mg/dL
+PT-0220,Pooja Shah,52.0,FEMALE,22/10/2025,Cold and Cough,BP: 122/71,97 mg/dl
+PT-0149,Sneha Gupta,5.0,Male,26-Jul-25,Anaemia,113/88,112mg/dL
+PT-0191,Meera Jadhav,47.0,female,22-Oct-25,Diabetes,124/83 mmHg,sugar 212
+PT-0127,Kavya Khan,21.0,male,13-Oct-25,Bronchial Asthma,108/70,135
+PT-0171,Vivaan Gupta,54.0,female,15-Mar-25,High BP,135 / 102,82 mg/dl
+PT-0154,Meera Shah,4.0,M,07/09/2025,ASTHMA ,BP: 102/67,sugar 116
+PT-0232,Anaya Gupta,12.0,Female,2025-12-14,gastritis,BP: 103/78,94
+PT-0148,Manish Sharma,11.0,male,24/01/2025,ASTHMA ,BP: 133/84,102mg/dL
+PT-0320,Neha Verma,33.0,F,28/11/2025,gastritis,120/87 mmHg,118mg/dL
+PT-0293,Aditya Dubey,26.0,female,2025-12-17,hypertension ,172 / 96,75mg/dL
+PT-0142,Riya Shah,34.0,female,01/11/2025,Type 2 Diabetes,BP: 130/67,sugar 220
+PT-0096,Vivaan Patil,25.0,F,2025-06-03,Fever,106 / 86,134mg/dL
+PT-0132,Manish Dubey,59.0,female,07/10/2025,High BP,146/99,91
+PT-0243,Karan Khan,47.0,F,2025-06-03,T2DM,102/86,235
+PT-0079,Neha Gupta,82.0,MALE,2025-10-13,High BP,159/90 mmHg,90mg/dL
+PT-0171,Vivaan Gupta,54.0,FEMALE,09-May-25,hypertension ,144 / 90,
+PT-0149,Sneha Gupta,5.0,Male,2025-12-13,Iron deficiency anaemia,100/74 mmHg,117 mg/dl
+PT-0184,Rohan Khan,42.0,M,05/12/2025,viral fever,116 / 80,133 mg/dl
+PT-0324,Rohan Verma,56.0,Female,09/11/2025,diabetes mellitus type-2,BP: 110/88,294mg/dL
+PT-0227,Aarav Singh,66.0,Female,2025-08-02,viral fever,114/66 mmHg,123 mg/dl
+PT-0119,Amit Verma,67.0,M,2025-10-28,high blood pressure,164/95 mmHg,sugar 82
+PT-0112,Arjun Sharma,72.0,F,25-Jul-25,hypertension ,169 / 104,92 mg/dl
+PT-0247,Karan Singh,64.0,female,07-Mar-25,hypertension ,143/101,100 mg/dl
+PT-0008,Aditya Verma,56.0,F,2025-07-01,HTN,171/94,90 mg/dl
+PT-0091,Arjun Kulkarni,57.0,MALE,06/11/2025,high blood pressure,156 / 98,sugar 94
+PT-0174,Arjun Verma,21.0,F,20-Mar-25,Acid Reflux,137/71,sugar 110
+PT-0270,Kavya Shah,42.0,Male,2025-11-23,pyrexia,BP: 106/84,130mg/dL
+PT-0345,Manish Dubey,45.0,female,31/03/2025,Fever,131 / 65,84
+PT-0021,Vivaan Gupta,45.0,FEMALE,03-Jun-25,Cold and Cough,129 / 74,99
+PT-0308,Arjun Yadav,20.0,Female,19-Jun-25,URTI,113/86 mmHg,92
+PT-0118,Arjun Patil,34.0,female,05-Jun-25,high blood pressure,147 / 108,84 mg/dl
+PT-0165,Sneha Patil,54.0,FEMALE,22-Apr-25,Asthma,BP: 107/86,103mg/dL
+PT-0273,Neha Gupta,46.0,Female,2025-07-25,fever (viral),137/80,131
+PT-0045,Rahul Gupta,29.0,male,2025-07-12,Iron deficiency anaemia,133/67 mmHg,sugar 107
+PT-0301,Amit Kulkarni,51.0,FEMALE,26/11/2025,high blood pressure,177/104 mmHg,
+PT-0062,Manish Khan,9.0,female,26-Jun-25,type2 diabetes,106 / 75,269 mg/dl
+PT-0258,Meera Shah,54.0,MALE,19/07/2025,HTN,168/98,93
+PT-0009,Amit Nair,10.0,MALE,14/07/2025,cold,127/74,114 mg/dl
+PT-0054,Arjun Verma,52.0,female,22-Jan-25,high blood pressure,152/105,79
+PT-0052,Karan Patil,,male,01/03/2025,Hypertension,BP: 176/95,sugar 82
+PT-0334,Manish Kulkarni,67.0,FEMALE,01-Feb-25,Fever,BP: 135/67,132
+PT-0117,Vivaan Sharma,1.0,M,22/09/2025,migraine,119/75,110
+PT-0060,Karan Dubey,33.0,male,23-Jun-25,asthma,136/78,sugar 106
+PT-0132,Manish Dubey,59.0,female,2025-12-19,High BP,171 / 86,123 mg/dl
+PT-0267,Manish Dubey,72.0,FEMALE,25-Sep-25,HTN,172/87,82
+PT-0136,Meera Kulkarni,64.0,F,2025-12-17,HTN,154/108 mmHg,sugar 124
+PT-0089,Sneha Mishra,56.0,MALE,12-Feb-25,cold & cough,BP: 124/75,81 mg/dl
+PT-0186,Isha Jadhav,31.0,FEMALE,07-Jun-25,viral fever,107 / 88,103mg/dL
+PT-0076,Meera Yadav,35.0,FEMALE,15/07/2025,Common Cold,BP: 134/69,82mg/dL
+PT-0273,Neha Gupta,46.0,female,2025-06-16,Viral Fever,120/72,90
+PT-0260,Kavya Patil,28.0,,12-Dec-25,Cold and Cough,111/75,118 mg/dl
+PT-0207,Rahul Mishra,63.0,F,16-Nov-25,high blood pressure,,127
+PT-0009,Amit Nair,10.0,MALE,26-Sep-25,cold,130/74,sugar 89
+PT-0071,Manish Nair,35.0,Female,15-Feb-25,Common Cold,111 / 78,134 mg/dl
+PT-0085,Neha More,53.0,F,27-May-25,Diabetes,111/68,284mg/dL
+PT-0217,Isha Yadav,50.0,Female,08/05/2025,T2DM,105/83 mmHg,295mg/dL
+PT-0153,Kavya Dubey,15.0,M,31/01/2025,Acid Reflux,136/86 mmHg,86
+PT-0289,Aarav Sharma,27.0,female,26/08/2025,cold & cough,135 / 79,87mg/dL
+PT-0321,Karan Khan,33.0,Male,27/01/2025,Cold and Cough,138/86,sugar 75
+PT-0176,Rohan Shah,50.0,Male,11-Nov-25,diabetes mellitus type-2,128 / 70,294mg/dL
+PT-0302,Riya Mishra,39.0,M,09-Oct-25,type2 diabetes,131 / 79,225
+PT-0335,Aarav Khan,42.0,Female,11/01/2025,diabetes mellitus type-2,130/76 mmHg,209mg/dL
+PT-0150,Aarav Gupta,56.0,M,23/02/2025,Hypertension,141 / 100,113mg/dL
+PT-0019,Aditya Yadav,36.0,M,2025-12-22,anemia,BP: 103/74,98
+PT-0104,Kavya Verma,49.0,male,02-Mar-25,hypertension ,175 / 98,114mg/dL
+PT-0106,Aditya Dubey,28.0,FEMALE,23/10/2025,URTI,104/85,sugar 100
+PT-0118,Arjun Patil,34.0,female,10-Aug-25,Viral Fever,121/65 mmHg,sugar 129
+PT-0219,Aditya Shah,47.0,Male,08/08/2025,Diabetes,136 / 71,212 mg/dl
+PT-0056,Rahul Singh,47.0,Male,2025-08-27,Type 2 Diabetes,111/80 mmHg,293 mg/dl
+PT-0312,Sneha Dubey,54.0,M,02/06/2025,T2DM,105 / 77,210 mg/dl
+PT-0261,Arjun Nair,59.0,female,2025-05-26,Type 2 Diabetes,101/84,164mg/dL
+PT-0203,Karan Sharma,37.0,Female,09/11/2025,Viral Fever,100 / 81,sugar 97
+PT-0217,Isha Yadav,50.0,female,31/05/2025,diabetes mellitus type-2,131/87,sugar 302
+PT-0071,Manish Nair,35.0,female,2025-04-20,Hypertension,154/103,sugar 134
+PT-0212,Riya More,33.0,FEMALE,17-Feb-25,diabetes mellitus type-2,118/75 mmHg,sugar 314
+BAD-ID,Rahul Singh,71.0,female,26-Mar-25,Asthma,135 / 67,114 mg/dl
+PT-0210,Vivaan Dubey,24.0,Male,15-Nov-25,cold,106/69 mmHg,sugar 89
+PT-0047,Meera Verma,67.0,male,27-Jan-25,Viral Fever,BP: 133/68,80mg/dL
+PT-0202,Kavya More,44.0,MALE,13/11/2025,cold & cough,BP: 115/88,103mg/dL
+PT-0035,Pooja More,55.0,FEMALE,14-Dec-25,High BP,137/92 mmHg,113 mg/dl
+PT-0141,Meera Patil,58.0,Male,09-Mar-25,Type 2 Diabetes,BP: 114/73,sugar 314
+PT-0072,Rahul Mishra,20.0,FEMALE,04-Jul-25,Viral Fever,111/69 mmHg,95mg/dL
+PT-0281,Divya Yadav,62.0,M,22-May-25,diabetes mellitus type-2,131 / 69,283 mg/dl
+PT-0297,Aarav Yadav,45.0,Male,29-Jun-25,Cold and Cough,,85mg/dL
+PT-0349,Manish Nair,44.0,female,2025-02-20,viral fever,116 / 67,94
+PT-0200,Divya Jadhav,26.0,F,2025-11-10,cold & cough,BP: 121/72,
+PT-0299,Kavya Verma,17.0,FEMALE,2025-01-21,fever (viral),BP: 118/79,118
+PT-0329,Arjun Mishra,50.0,Female,11/11/2025,high blood pressure,BP: 140/86,104mg/dL
+PT-0294,Manish Kulkarni,50.0,F,2025-03-25,HTN,167 / 92,125 mg/dl
+PT-0335,Aarav Khan,42.0,Female,23-Jun-25,diabetes mellitus type-2,,320
+PT-0039,Isha Khan,48.0,Male,12-May-25,Common Cold,111/85 mmHg,
+PT-0013,Pooja Kulkarni,4.0,M,21/10/2025,anemia,120/68 mmHg,130 mg/dl
+PT-0314,Karan Yadav,26.0,Male,05/08/2025,viral fever,BP: 123/80,sugar 127
+PT-0062,Manish Khan,9.0,Female,2025-08-13,Gastritis,118/77 mmHg,90mg/dL
+PT-0135,Aditya Verma,41.0,Female,2025-06-19,high blood pressure,152/96,sugar 96
+PT-0072,Rahul Mishra,20.0,Female,18/07/2025,Fever,121/74,sugar 91
+PT-0323,Vivaan Singh,1.0,Female,2025-03-18,URTI,116/70 mmHg,102 mg/dl
+PT-0192,Anaya Singh,76.0,Male,13-May-25,cold & cough,BP: 120/78,108 mg/dl
+PT-0257,Amit Yadav,51.0,Male,01/11/2025,high blood pressure,,121mg/dL
+PT-0102,Sneha Jadhav,21.0,FEMALE,12/11/2025,asthma,105/83,125mg/dL
+PT-0264,Neha Mishra,44.0,FEMALE,2025-10-17,Iron deficiency anaemia,100/66 mmHg,92mg/dL
+PT-0331,Riya Verma,38.0,Female,2025-10-31,cold & cough,107 / 65,129 mg/dl
+PT-0077,Karan Yadav,69.0,M,2025-07-21,fever (viral),101 / 72,79 mg/dl
+PT-0125,Kavya Verma,,Male,03-Nov-25,HTN,BP: 166/102,86
+PT-0066,Riya More,33.0,FEMALE,2025-06-03,High BP,156/106,sugar 101
+PT-0155,Divya Singh,27.0,MALE,22/03/2025,viral fever,BP: 104/80,sugar 90
+PT-0302,Riya Mishra,39.0,male,24-Dec-25,T2DM,134/82,158
+PT-0056,Rahul Singh,47.0,male,09/07/2025,Type 2 Diabetes,BP: 136/69,sugar 251
+PT-0210,Vivaan Dubey,24.0,Male,25/10/2025,Viral Fever,115/70 mmHg,sugar 80
+PT-0286,Pooja Shah,56.0,Female,13/12/2025,Fever,105/75,113mg/dL
+PT-0041,Karan Dubey,44.0,female,2025-07-08,Type 2 Diabetes,138/81 mmHg,268 mg/dl
+PT-0020,Arjun Patil,36.0,FEMALE,16-May-25,High BP,164/93,132
+PT-0166,Vivaan Shah,17.0,female,2025-02-28,Headache (migraine),123/81 mmHg,106 mg/dl
+PT-0090,Amit Sharma,,Female,14-Oct-25,hypertension ,145/106 mmHg,85mg/dL
+PT-0209,Aarav Patil,75.0,MALE,04/03/2025,Hypertension,,112 mg/dl
+PT-0006,Kavya Sharma,13.0,female,29/09/2025,URTI,BP: 117/74,89 mg/dl
+PT-0082,Karan Mishra,1.0,Female,29/08/2025,High BP,161 / 86,122mg/dL
+PT-0229,Kavya Yadav,46.0,Female,05/06/2025,High BP,174 / 86,104
+PT-0303,Pooja More,28.0,female,01-Apr-25,viral fever,131 / 78,94
+PT-0269,Rohan Verma,25.0,Male,2025-05-29,ASTHMA ,105/65,86 mg/dl
+PT-0073,Karan Mishra,62.0,F,09-Jun-25,T2DM,123 / 84,206mg/dL
+PT-0251,Arjun Gupta,45.0,female,2025-01-28,Fever,101/72 mmHg,119
+PT-0171,Vivaan Gupta,54.0,FEMALE,29-Mar-25,hypertension ,140 / 94,sugar 122
+PT-0005,Meera Patil,34.0,M,2025-04-08,high blood pressure,166 / 102,119
+PT-0315,Pooja More,38.0,MALE,10/12/2025,Cold and Cough,107 / 82,129
+PT-0101,Divya Mishra,13.0,Female,22-Dec-25,asthma,131 / 74,sugar 86
+PT-0129,Rahul More,51.0,MALE,2025-03-24,high blood pressure,171 / 105,85
+PT-0119,Amit Verma,67.0,Male,2025-08-02,High BP,151/95 mmHg,sugar 119
+PT-0073,Karan Mishra,62.0,Female,23/08/2025,type2 diabetes,123/78 mmHg,287mg/dL
+PT-0081,Aarav Dubey,36.0,male,03/05/2025,URTI,BP: 134/85,sugar 94
+PT-0134,Anaya Verma,43.0,Male,11-Aug-25,diabetes mellitus type-2,BP: 138/73,167 mg/dl
+PT-0004,Anaya Shah,7.0,Female,2025-10-05,Bronchial Asthma,128/72 mmHg,111
+PT-0118,Arjun Patil,34.0,female,10-Aug-25,Viral Fever,121/65 mmHg,sugar 129
+PT-0168,Anaya Nair,55.0,M,2025-06-19,cold & cough,116/82,
+PT-0175,Karan Gupta,9.0,male,2025-04-25,ASTHMA ,132/81,sugar 100
+PT-0248,Karan Sharma,26.0,MALE,22/10/2025,pyrexia,121 / 82,86 mg/dl
+PT-0142,Riya Shah,34.0,female,20-Dec-25,T2DM,112 / 69,164
+PT-0245,Meera Khan,27.0,female,19-May-25,Migraine,,sugar 114
+PT-0313,Divya Kulkarni,54.0,F,16/02/2025,Cold and Cough,137/88 mmHg,126mg/dL
+PT-0296,Rohan Shah,67.0,M,17/05/2025,Hypertension,151/86,94 mg/dl
+PT-0004,Anaya Shah,7.0,F,01/12/2025,Bronchial Asthma,111 / 80,sugar 97
+PT-0088,Isha Yadav,13.0,male,10/10/2025,anemia,114/76 mmHg,102mg/dL
+PT-0015,Aarav Yadav,32.0,male,25/08/2025,high blood pressure,165/92 mmHg,110mg/dL
+PT-0249,Anaya Nair,53.0,FEMALE,2025-08-16,Gastritis,BP: 138/77,106 mg/dl
+PT-0149,Sneha Gupta,5.0,M,2025-09-20,Iron deficiency anaemia,,99 mg/dl
+PT-0179,Vivaan Sharma,35.0,FEMALE,25/04/2025,Bronchial Asthma,131/80,107mg/dL
+PT-0036,Anaya Gupta,49.0,MALE,2025-07-31,high blood pressure,139/95 mmHg,111
+PT-0288,Aditya Singh,4.0,female,10/07/2025,Fever,128/82,88
+PT-0143,Meera More,30.0,F,03-Aug-25,cold,112 / 75,118
+PT-0280,Aditya Mishra,83.0,female,18/10/2025,hypertension ,158/110,87
+PT-0087,Aditya Singh,16.0,M,28-Sep-25,Fever,134/83,
+PT-0025,Riya Dubey,71.0,F,2025-04-19,High BP,150 / 89,79mg/dL
+PT-0119,Amit Verma,67.0,male,2025-03-14,Hypertension,149/101 mmHg,sugar 119
+PT-0278,Arjun Kulkarni,59.0,F,09-Jul-25,Gastritis,BP: 124/87,108 mg/dl
+PT-0161,Divya Mishra,43.0,M,22/12/2025,cold,130/83 mmHg,sugar 118
+PT-0002,Karan Verma,65.0,Male,29-Jun-25,Type 2 Diabetes,102 / 65,201 mg/dl
+PT-0244,Amit Gupta,66.0,FEMALE,13-Jun-25,Hypertension,152 / 89,92 mg/dl
+PT-0196,Karan Jadhav,54.0,FEMALE,13-Sep-25,migraine,BP: 123/77,103mg/dL
+PT-0150,Aarav Gupta,56.0,Male,11/04/2025,high blood pressure,153/90,110
+PT-0264,Neha Mishra,44.0,F,16/05/2025,Anaemia,125/70 mmHg,81mg/dL
+PT-0149,Sneha Gupta,5.0,M,24/08/2025,Iron deficiency anaemia,116/82,113 mg/dl
+PT-0325,Manish Dubey,65.0,MALE,09-Feb-25,Anaemia,BP: 121/65,118 mg/dl
+PT-0290,Pooja Kulkarni,76.0,MALE,2025-06-03,T2DM,126/70 mmHg,315mg/dL
+PT-0296,Rohan Shah,67.0,M,2025-02-27,high blood pressure,162 / 86,81 mg/dl
+PT-0212,Riya More,33.0,female,10-Jan-25,diabetes mellitus type-2,120/88,318
+PT-0057,Karan Singh,31.0,Female,2025-09-09,URTI,111/87 mmHg,sugar 80
+PT-0342,Kavya Kulkarni,60.0,male,2025-05-13,Type 2 Diabetes,BP: 107/79,296 mg/dl
+PT-0203,Karan Sharma,37.0,female,10/09/2025,fever (viral),134/72,sugar 103
+PT-0022,Anaya Khan,51.0,female,12-May-25,migraine,107/79,84mg/dL
+PT-0209,Aarav Patil,75.0,M,22/01/2025,fever (viral),BP: 119/71,131 mg/dl
+PT-0280,Aditya Mishra,83.0,female,2025-08-05,Hypertension,158/96 mmHg,106 mg/dl
+PT-0174,Arjun Verma,21.0,F,25/02/2025,viral fever,BP: 134/71,121 mg/dl
+PT-0300,Sneha Yadav,35.0,F,2025-12-04,URTI,125/87,122mg/dL
+PT-0068,Sneha Yadav,57.0,female,24-Aug-25,Fever,130 / 71,sugar 92
+PT-0243,Karan Khan,47.0,F,15-Mar-25,diabetes mellitus type-2,113/88,267
+PT-0023,Isha Nair,3.0,F,24/01/2025,ASTHMA ,107 / 68,131mg/dL
+PT-0090,Amit Sharma,63.0,female,01/12/2025,high blood pressure,144 / 87,sugar 102
+PT-0275,Aarav Jadhav,46.0,,2025-08-23,T2DM,114 / 74,313mg/dL
+PT-0318,Pooja Jadhav,59.0,F,28-Apr-25,hypertension ,175/92,104mg/dL
+PT-0068,Sneha Yadav,57.0,female,05-Oct-25,Anaemia,131/75 mmHg,sugar 97
+PT-0162,Amit Singh,30.0,M,2025-03-16,Cold and Cough,BP: 110/74,84 mg/dl
+PT-0046,Karan Shah,17.0,Male,31/10/2025,cold,BP: 128/79,124
+PT-0319,Rahul Patil,53.0,FEMALE,2025-11-17,high blood pressure,BP: 144/85,91mg/dL
+PT-0222,Meera More,71.0,Male,19-Apr-25,type2 diabetes,116/82 mmHg,309mg/dL
+PT-0337,Manish More,28.0,male,2025-06-24,cold,138/86,120 mg/dl
+PT-0234,Divya Verma,59.0,Female,2025-09-04,Hypertension,176/96,84 mg/dl
+PT-0036,Anaya Gupta,49.0,Male,12-Jul-25,hypertension ,BP: 177/110,79
+PT-0194,Anaya Dubey,29.0,female,11/06/2025,Migraine,132/73 mmHg,89mg/dL
+PT-0180,Rahul Nair,52.0,Male,2025-05-24,HTN,145/96,117mg/dL
+PT-0169,Pooja Nair,17.0,F,11-Dec-25,pyrexia,104/88,119 mg/dl
+PT-0227,Aarav Singh,66.0,F,14-May-25,cold,117 / 84,113mg/dL
+PT-0129,Rahul More,51.0,MALE,25/01/2025,high blood pressure,145/98 mmHg,131
+PT-0167,Pooja Gupta,42.0,M,2025-10-03,gastritis,127 / 68,109
+PT-0107,Neha Gupta,40.0,female,11/09/2025,gastritis,BP: 136/80,132 mg/dl
+PT-0329,Arjun Mishra,50.0,FEMALE,14-Dec-25,hypertension ,140/94 mmHg,102 mg/dl
+PT-0112,Arjun Sharma,72.0,F,16-Sep-25,HTN,BP: 144/102,100 mg/dl
+PT-0239,Aarav Shah,64.0,Female,21-Jun-25,high blood pressure,169/95 mmHg,125
+PT-0211,Rohan Mishra,36.0,female,11-Jan-25,cold & cough,116/66 mmHg,120
+PT-0046,Karan Shah,17.0,Male,08/09/2025,pyrexia,118/88 mmHg,89mg/dL
+PT-0343,Aarav Gupta,37.0,MALE,2025-08-06,Asthma,103 / 78,105mg/dL
+PT-0137,Rohan Gupta,28.0,female,2025-07-28,cold,BP: 110/67,120
+PT-0273,Neha Gupta,46.0,female,2025-06-16,Viral Fever,120/72,90
+PT-0050,Riya Yadav,,MALE,25/04/2025,Bronchial Asthma,101/76,97mg/dL
+PT-0269,Rohan Verma,25.0,male,28-Mar-25,asthma,128/72,83 mg/dl
+PT-0126,Anaya Patil,57.0,M,2025-02-01,type2 diabetes,BP: 109/68,sugar 168
+PT-0190,Amit Sharma,39.0,male,09-Oct-25,type2 diabetes,BP: 137/76,220mg/dL
+PT-0130,Riya Shah,19.0,male,08-Oct-25,Iron deficiency anaemia,130/87,102mg/dL
+PT-0272,Sneha Nair,46.0,F,2025-08-21,Hypertension,169 / 90,125 mg/dl
+PT-0319,Rahul Patil,,FEMALE,10/10/2025,HTN,162 / 91,sugar 127
+PT-0240,Aditya Gupta,,F,2025-12-14,acidity,122 / 67,92 mg/dl
+PT-0104,Kavya Verma,49.0,male,11-Apr-25,Cold and Cough,138 / 82,sugar 95
+PT-0190,Amit Sharma,39.0,MALE,16/11/2025,type2 diabetes,100 / 73,254 mg/dl
+PT-0250,Kavya Khan,45.0,female,15/12/2025,Bronchial Asthma,BP: 127/87,80 mg/dl
+PT-0026,Rahul Mishra,71.0,M,17/03/2025,HTN,BP: 143/102,126mg/dL
+PT-0003,Pooja Singh,41.0,M,08-Aug-25,Cold and Cough,100/78 mmHg,81
+PT-0304,Anaya Kulkarni,51.0,FEMALE,17/12/2025,cold,110/81,sugar 100
+PT-0130,Riya Shah,19.0,M,16/12/2025,gastritis,BP: 112/78,sugar 117
+PT-0279,Rahul Kulkarni,29.0,male,11-Feb-25,Viral Fever,BP: 132/86,131 mg/dl
+PT-0322,Arjun Mishra,45.0,female,2025-09-25,HTN,BP: 166/93,134
+PT-0285,Arjun Patil,61.0,MALE,2025-08-30,high blood pressure,155/89,sugar 122
+PT-0062,Manish Khan,9.0,Female,2025-10-07,URTI,132/79 mmHg,sugar 131
+PT-0252,Amit Patil,45.0,F,26-Apr-25,fever (viral),BP: 115/87,sugar 101
+PT-0279,Rahul Kulkarni,29.0,male,2025-06-04,hypertension ,142/105 mmHg,122mg/dL
+PT-0006,Kavya Sharma,13.0,Female,2025-11-06,cold & cough,BP: 130/73,81mg/dL
+PT-0109,Amit Kulkarni,10.0,MALE,03-Mar-25,asthma,130 / 67,99 mg/dl
+PT-0158,Meera Sharma,36.0,M,29/07/2025,type2 diabetes,112/71,250mg/dL
+PT-0016,Sneha Dubey,26.0,female,17/08/2025,cold,134/77 mmHg,sugar 134
+PT-0095,Riya Verma,9.0,Male,20/07/2025,Common Cold,BP: 130/68,101 mg/dl
+PT-0103,Amit More,56.0,Female,20/11/2025,Type 2 Diabetes,115/74,sugar 265
+PT-0059,Meera Mishra,43.0,Male,24/03/2025,Headache (migraine),BP: 118/67,sugar 87
+PT-0111,Pooja Patil,36.0,M,2025-01-30,Fever,113/66,135
+PT-0284,Amit Shah,47.0,Male,2025-12-21,HTN,BP: 142/86,111mg/dL
+PT-0345,Manish Dubey,45.0,FEMALE,2025-03-02,Viral Fever,BP: 123/83,77mg/dL
+PT-0214,Meera Singh,48.0,Female,06-Feb-25,Type 2 Diabetes,106 / 88,286
+PT-0264,Neha Mishra,44.0,FEMALE,12/12/2025,ASTHMA ,125/88,109mg/dL
+PT-0235,Aditya More,22.0,male,02-Apr-25,gastritis,BP: 129/88,134 mg/dl
+PT-0074,Aarav Shah,45.0,MALE,08/04/2025,Gastritis,,121 mg/dl
+PT-0021,Vivaan Gupta,45.0,F,24-Sep-25,URTI,BP: 118/72,89mg/dL
+PT-0248,Karan Sharma,26.0,MALE,2025-09-30,pyrexia,115 / 82,105
+PT-0122,Meera Singh,57.0,Male,2025-04-24,Diabetes,123/86,sugar 299
+PT-0271,Manish Shah,27.0,MALE,18/03/2025,cold & cough,110/86,sugar 78
+PT-0263,Anaya Dubey,52.0,female,21/12/2025,cold & cough,104/73,99
+PT-0146,Kavya Kulkarni,36.0,Male,18-Apr-25,asthma,131 / 67,114
+PT-0020,Arjun Patil,36.0,Female,2025-04-03,Hypertension,174 / 97,106mg/dL
+PT-0174,Arjun Verma,21.0,F,20-Mar-25,Acid Reflux,137/71,sugar 110
+PT-0154,Meera Shah,4.0,Male,22-Sep-25,Bronchial Asthma,133/81,
+PT-0224,Rohan Verma,39.0,MALE,29/09/2025,Iron deficiency anaemia,BP: 110/65,sugar 118
+PT-0063,Pooja Singh,68.0,M,2025-06-30,T2DM,131/84 mmHg,223 mg/dl
+PT-0336,Neha Yadav,42.0,MALE,21/02/2025,High BP,150/91,sugar 76
+PT-0301,Amit Kulkarni,51.0,FEMALE,2025-12-28,Hypertension,151/100 mmHg,89mg/dL
+PT-0024,Karan Yadav,,F,30-May-25,acidity,BP: 134/85,78
+PT-0115,Vivaan Dubey,19.0,F,2025-10-21,pyrexia,100/66,90 mg/dl
+PT-0011,Aditya Dubey,60.0,F,26/11/2025,T2DM,138/73,173mg/dL
+PT-0228,Arjun Yadav,11.0,MALE,14-Apr-25,Diabetes,,259
+PT-0049,Riya Verma,44.0,M,13-Sep-25,hypertension ,171 / 92,93
+PT-0074,Aarav Shah,45.0,MALE,2025-03-18,gastritis,137/80,132
+PT-0237,Neha More,56.0,male,19/12/2025,hypertension ,BP: 155/93,134mg/dL
+PT-0160,Riya Nair,23.0,female,16-Aug-25,pyrexia,120 / 87,87mg/dL
+PT-0072,Rahul Mishra,20.0,Female,2025-03-10,Fever,,sugar 116
+PT-0018,Karan Singh,33.0,F,17-Nov-25,Common Cold,BP: 115/85,89 mg/dl
+PT-0298,Anaya Yadav,24.0,Male,08-Jan-25,asthma,118/70,121 mg/dl
+PT-0010,Aarav Mishra,15.0,Female,30/04/2025,Common Cold,134 / 72,sugar 133
+PT-0331,Riya Verma,38.0,FEMALE,02-Jun-25,URTI,116 / 75,88mg/dL
+PT-0124,Divya Yadav,46.0,F,27/09/2025,Fever,130/82 mmHg,sugar 97
+PT-0276,Neha Verma,50.0,Female,07/05/2025,high blood pressure,172 / 92,133 mg/dl
+PT-0205,Rohan Shah,42.0,F,2025-09-30,viral fever,118/68 mmHg,114
+PT-0126,Anaya Patil,57.0,MALE,2025-01-11,T2DM,BP: 112/69,sugar 195
+PT-0055,Divya Gupta,34.0,MALE,2025-11-08,viral fever,BP: 104/72,98
+PT-0086,Amit Nair,34.0,F,23-Dec-25,Headache (migraine),102/67 mmHg,99
+PT-0347,Rahul Singh,71.0,FEMALE,20-Jun-25,Viral Fever,107 / 86,sugar 76
+PT-0181,Anaya Patil,56.0,Male,2025-10-31,hypertension ,137 / 103,78mg/dL
+PT-0256,Kavya Sharma,52.0,Male,06-Nov-25,Acid Reflux,BP: 123/70,125mg/dL
+PT-0300,Sneha Yadav,35.0,Female,26/12/2025,cold & cough,138/77,89
+PT-0156,Aditya Jadhav,44.0,male,2025-09-22,Diabetes,101/68 mmHg,255 mg/dl
+PT-0332,Kavya Gupta,30.0,Male,09-Sep-25,fever (viral),131/80,130
+PT-0201,Riya Patil,44.0,FEMALE,2025-12-25,Hypertension,139/100,76
+PT-0214,Meera Singh,48.0,Female,16-Mar-25,gastritis,135/88 mmHg,122 mg/dl
+PT-0227,Aarav Singh,66.0,female,2025-06-26,URTI,108/81 mmHg,sugar 120
+PT-0144,Aarav Patil,9.0,Male,07-Nov-25,Fever,BP: 126/75,sugar 91
+PT-0044,Pooja Singh,59.0,Female,03/12/2025,Hypertension,172 / 106,sugar 133
+PT-0110,Anaya Verma,32.0,Female,26-May-25,migraine,118/85,125mg/dL
+PT-0276,Neha Verma,50.0,F,26/09/2025,high blood pressure,150/87,119
+PT-0078,Arjun Patil,78.0,female,22-Oct-25,type2 diabetes,BP: 120/72,186mg/dL
+PT-0283,Vivaan Jadhav,56.0,female,2025-07-10,diabetes mellitus type-2,122/74 mmHg,192mg/dL
+PT-0316,Karan Yadav,53.0,F,2025-10-22,diabetes mellitus type-2,128 / 85,150
+PT-0265,Neha Shah,72.0,F,24/06/2025,T2DM,112/70,248mg/dL
+PT-0114,Pooja Sharma,1.0,Female,13-May-25,Fever,BP: 107/65,126
+PT-0177,Neha Kulkarni,,Male,09-Jul-25,migraine,124/80 mmHg,131 mg/dl
+PT-0164,Vivaan More,30.0,female,2025-01-28,pyrexia,BP: 128/72,123mg/dL
+PT-0108,Isha Kulkarni,17.0,Male,17/11/2025,Common Cold,106 / 65,
+PT-0066,Riya More,33.0,FEMALE,2025-06-03,High BP,156/106,sugar 101
+PT-0105,Meera Yadav,50.0,M,30/07/2025,asthma,108 / 72,sugar 120
+PT-0087,Aditya Singh,16.0,,11-Aug-25,Viral Fever,133 / 66,88
+PT-0185,Vivaan Verma,16.0,male,05-Jun-25,Bronchial Asthma,125/71 mmHg,110
+PT-0022,Anaya Khan,51.0,female,2025-08-31,viral fever,BP: 130/65,133mg/dL
+PT-0253,Manish Nair,9.0,male,20/12/2025,Iron deficiency anaemia,105/81,90
+PT-0004,Anaya Shah,7.0,Female,11-Aug-25,Bronchial Asthma,134/80 mmHg,sugar 102
+PT-0140,Vivaan Kulkarni,46.0,Female,2025-10-20,HTN,BP: 178/91,116
+PT-0046,Karan Shah,17.0,MALE,2025-08-20,asthma,111 / 87,121
+PT-0295,Manish Verma,25.0,F,05-Jun-25,Type 2 Diabetes,114 / 69,sugar 208
+PT-0222,Meera More,71.0,male,2025-06-13,Diabetes,100/67 mmHg,sugar 319
+PT-0247,Karan Singh,64.0,F,16/01/2025,Hypertension,157/100 mmHg,129mg/dL
+PT-0040,Aditya Shah,4.0,FEMALE,2025-11-18,URTI,BP: 128/85,sugar 125
+PT-0093,Isha More,27.0,FEMALE,09-Jun-25,Viral Fever,123/87,81mg/dL
+PT-0318,Pooja Jadhav,59.0,Female,2025-06-14,high blood pressure,BP: 174/98,84 mg/dl
+PT-0211,Rohan Mishra,36.0,FEMALE,2025-04-06,cold,BP: 111/82,95
+PT-0198,Arjun Verma,29.0,female,04/07/2025,Viral Fever,BP: 126/68,130mg/dL
+PT-0333,Aarav More,48.0,F,05-Jan-25,high blood pressure,BP: 161/100,77
+PT-0307,Amit Mishra,,male,09/05/2025,Viral Fever,119/83 mmHg,126mg/dL
+PT-0227,Aarav Singh,66.0,FEMALE,17/04/2025,Cold and Cough,BP: 128/88,84mg/dL
+PT-0106,Aditya Dubey,28.0,FEMALE,23/12/2025,cold,100/88,121
+PT-0200,Divya Jadhav,26.0,FEMALE,28/12/2025,URTI,123/88 mmHg,
+PT-0348,Meera Sharma,48.0,female,01/10/2025,hypertension ,137/100,96
+PT-0119,Amit Verma,67.0,MALE,25/09/2025,HTN,139 / 91,124 mg/dl
+PT-0331,Riya Verma,38.0,F,26/06/2025,Asthma,100/77,75mg/dL
+PT-0289,Aarav Sharma,27.0,F,2025-08-01,cold & cough,BP: 119/80,79
+PT-0308,Arjun Yadav,20.0,female,2025-06-03,URTI,125/73 mmHg,117mg/dL
+PT-0111,Pooja Patil,36.0,Male,07/01/2025,Headache (migraine),126 / 76,
+PT-0100,Rohan Singh,57.0,male,2025-05-03,diabetes mellitus type-2,,280
