@@ -92,6 +92,6 @@ python-hospital-patient-analytics-G20/
 ## Group members
 | Name | Roll No | Contribution |
 |---|---|---|
-| Member A | FM____ | Data creation, regex cleaning, data structures (`generate_data.py`, `cleaning.py`, `records.py`) |
-| Member B | FM____ | NumPy/Pandas analysis and visualisation (`analysis.py`, `visuals.py`) |
+| Shivam Dubey | FM1215 | Data creation, regex cleaning, data structures (`generate_data.py`, `cleaning.py`, `records.py`) |
+| Yash Kharat | FM1209 | NumPy/Pandas analysis and visualisation (`analysis.py`, `visuals.py`) |
 | Both | | README, slides, testing |
