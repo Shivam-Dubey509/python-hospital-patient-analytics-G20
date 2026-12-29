@@ -1,0 +1,613 @@
+patient_id,name,age,gender,visit_date,diagnosis,systolic,diastolic,blood_sugar_mgdl
+PT-0001,Anaya Sharma,48,Male,2025-06-17,Common Cold,117.0,78.0,128.0
+PT-0002,Karan Verma,65,Male,2025-06-29,Type 2 Diabetes,102.0,65.0,201.0
+PT-0002,Karan Verma,65,Male,2025-08-01,Type 2 Diabetes,107.0,83.0,269.0
+PT-0002,Karan Verma,65,Male,2025-10-01,Type 2 Diabetes,107.0,70.0,177.0
+PT-0002,Karan Verma,65,Male,2025-11-23,Type 2 Diabetes,104.0,83.0,176.0
+PT-0003,Pooja Singh,41,Male,2025-08-08,Common Cold,100.0,78.0,81.0
+PT-0004,Anaya Shah,7,Female,2025-08-11,Asthma,134.0,80.0,102.0
+PT-0004,Anaya Shah,7,Female,2025-10-05,Asthma,128.0,72.0,111.0
+PT-0004,Anaya Shah,7,Female,2025-12-01,Asthma,111.0,80.0,97.0
+PT-0005,Meera Patil,34,Male,2025-04-08,Hypertension,166.0,102.0,119.0
+PT-0005,Meera Patil,34,Male,2025-06-23,Hypertension,153.0,92.0,119.0
+PT-0006,Kavya Sharma,13,Female,2025-09-29,Common Cold,117.0,74.0,89.0
+PT-0006,Kavya Sharma,13,Female,2025-11-06,Common Cold,130.0,73.0,81.0
+PT-0007,Aarav Patil,43,Male,2025-01-28,Hypertension,175.0,109.0,81.0
+PT-0008,Aditya Verma,56,Female,2025-04-05,Hypertension,142.0,87.0,106.0
+PT-0008,Aditya Verma,56,Female,2025-07-01,Hypertension,171.0,94.0,90.0
+PT-0009,Amit Nair,10,Male,2025-07-14,Common Cold,127.0,74.0,114.0
+PT-0009,Amit Nair,10,Male,2025-08-23,Common Cold,110.0,72.0,110.0
+PT-0009,Amit Nair,10,Male,2025-09-26,Common Cold,130.0,74.0,89.0
+PT-0010,Aarav Mishra,15,Female,2025-04-30,Common Cold,134.0,72.0,133.0
+PT-0011,Aditya Dubey,60,Female,2025-08-28,Type 2 Diabetes,117.0,81.0,262.0
+PT-0011,Aditya Dubey,60,Female,2025-11-26,Type 2 Diabetes,138.0,73.0,173.0
+PT-0012,Meera Gupta,43,Male,2025-12-11,Asthma,111.0,80.0,133.0
+PT-0013,Pooja Kulkarni,43,Male,2025-07-29,Anaemia,126.0,87.0,93.0
+PT-0013,Pooja Kulkarni,4,Male,2025-10-21,Anaemia,120.0,68.0,130.0
+PT-0014,Karan Yadav,47,Male,2025-07-05,Viral Fever,103.0,71.0,110.0
+PT-0015,Aarav Yadav,32,Male,2025-06-09,Viral Fever,107.0,79.0,116.0
+PT-0015,Aarav Yadav,32,Male,2025-08-25,Hypertension,165.0,92.0,110.0
+PT-0016,Sneha Dubey,26,Female,2025-08-17,Common Cold,134.0,77.0,134.0
+PT-0016,Sneha Dubey,26,Female,2025-09-24,Hypertension,137.0,95.0,120.0
+PT-0016,Sneha Dubey,26,Female,2025-11-26,Common Cold,108.0,81.0,130.0
+PT-0017,Kavya Khan,56,Male,2025-12-02,Type 2 Diabetes,116.0,75.0,316.0
+PT-0018,Karan Singh,33,Female,2025-11-17,Common Cold,115.0,85.0,89.0
+PT-0019,Aditya Yadav,36,Male,2025-12-22,Anaemia,103.0,74.0,98.0
+PT-0020,Arjun Patil,36,Female,2025-04-03,Hypertension,174.0,97.0,106.0
+PT-0020,Arjun Patil,36,Female,2025-05-16,Hypertension,164.0,93.0,132.0
+PT-0021,Vivaan Gupta,45,Female,2025-06-03,Common Cold,129.0,74.0,99.0
+PT-0021,Vivaan Gupta,45,Female,2025-06-30,Common Cold,118.0,65.0,92.0
+PT-0021,Vivaan Gupta,45,Female,2025-09-24,Common Cold,118.0,72.0,89.0
+PT-0021,Vivaan Gupta,45,Female,2025-11-09,Common Cold,102.0,74.0,77.0
+PT-0021,Vivaan Gupta,45,Female,2025-12-09,Common Cold,111.0,71.0,125.0
+PT-0022,Anaya Khan,51,Female,2025-05-12,Migraine,107.0,79.0,84.0
+PT-0022,Anaya Khan,51,Female,2025-07-15,Common Cold,100.0,73.0,104.0
+PT-0022,Anaya Khan,51,Female,2025-08-31,Viral Fever,130.0,65.0,133.0
+PT-0023,Isha Nair,3,Female,2025-01-24,Asthma,107.0,68.0,131.0
+PT-0024,Karan Yadav,41,Female,2025-03-21,Common Cold,117.0,66.0,88.0
+PT-0024,Karan Yadav,43,Female,2025-05-30,Gastritis,134.0,85.0,78.0
+PT-0025,Riya Dubey,71,Female,2025-04-19,Hypertension,150.0,89.0,79.0
+PT-0026,Rahul Mishra,71,Male,2025-03-17,Hypertension,143.0,102.0,126.0
+PT-0027,Anaya Gupta,38,Male,2025-01-09,Common Cold,133.0,68.0,105.0
+PT-0027,Anaya Gupta,38,Male,2025-03-10,Common Cold,114.0,84.0,121.0
+PT-0029,Neha More,43,Female,2025-11-02,Type 2 Diabetes,,,
+PT-0030,Isha Nair,18,Male,2025-08-21,Viral Fever,120.0,86.0,98.0
+PT-0030,Isha Nair,18,Male,2025-11-03,Viral Fever,106.0,88.0,126.0
+PT-0031,Aditya Dubey,69,Male,2025-12-07,Type 2 Diabetes,118.0,84.0,240.0
+PT-0032,Vivaan Sharma,28,Male,2025-04-25,Viral Fever,136.0,72.0,129.0
+PT-0032,Vivaan Sharma,28,Male,2025-06-12,Viral Fever,121.0,76.0,86.0
+PT-0033,Pooja Yadav,61,Male,2025-09-29,Common Cold,110.0,76.0,121.0
+PT-0034,Neha Patil,42,Male,2025-11-13,Asthma,117.0,79.0,106.0
+PT-0035,Pooja More,55,Female,2025-12-14,Hypertension,137.0,92.0,113.0
+PT-0036,Anaya Gupta,49,Male,2025-05-11,Hypertension,135.0,100.0,86.0
+PT-0036,Anaya Gupta,49,Male,2025-07-12,Hypertension,177.0,110.0,79.0
+PT-0036,Anaya Gupta,49,Male,2025-07-31,Hypertension,139.0,95.0,111.0
+PT-0037,Karan Kulkarni,29,Male,2025-11-13,Hypertension,140.0,98.0,90.0
+PT-0038,Isha Singh,43,Male,2025-06-08,Hypertension,175.0,88.0,132.0
+PT-0039,Isha Khan,48,Male,2025-05-12,Common Cold,111.0,85.0,
+PT-0040,Aditya Shah,4,Female,2025-11-18,Common Cold,128.0,85.0,125.0
+PT-0041,Karan Dubey,44,Female,2025-07-08,Type 2 Diabetes,138.0,81.0,268.0
+PT-0042,Vivaan Nair,34,Male,2025-09-01,Gastritis,121.0,87.0,107.0
+PT-0043,Sneha Mishra,43,Male,2025-05-25,Hypertension,178.0,104.0,125.0
+PT-0044,Pooja Singh,59,Female,2025-12-03,Hypertension,172.0,106.0,133.0
+PT-0045,Rahul Gupta,29,Male,2025-07-12,Anaemia,133.0,67.0,107.0
+PT-0046,Karan Shah,17,Male,2025-06-24,Viral Fever,104.0,74.0,107.0
+PT-0046,Karan Shah,17,Male,2025-08-20,Asthma,111.0,87.0,121.0
+PT-0046,Karan Shah,17,Male,2025-09-08,Viral Fever,118.0,88.0,89.0
+PT-0046,Karan Shah,17,Male,2025-10-31,Common Cold,128.0,79.0,124.0
+PT-0047,Meera Verma,67,Male,2025-01-27,Viral Fever,133.0,68.0,80.0
+PT-0047,Meera Verma,67,Male,2025-03-16,Viral Fever,114.0,79.0,134.0
+PT-0047,Meera Verma,67,Male,2025-05-22,Viral Fever,105.0,76.0,76.0
+PT-0047,Meera Verma,67,Male,2025-06-17,Common Cold,118.0,80.0,123.0
+PT-0048,Arjun More,23,Male,2025-04-21,Asthma,107.0,74.0,94.0
+PT-0049,Riya Verma,44,Male,2025-09-13,Hypertension,171.0,92.0,93.0
+PT-0050,Riya Yadav,10,Male,2025-04-06,Asthma,104.0,81.0,99.0
+PT-0050,Riya Yadav,43,Male,2025-04-25,Asthma,101.0,76.0,97.0
+PT-0051,Arjun Gupta,33,Male,2025-06-23,Hypertension,175.0,90.0,79.0
+PT-0052,Karan Patil,44,Male,2025-01-22,Hypertension,160.0,102.0,91.0
+PT-0052,Karan Patil,43,Male,2025-03-01,Hypertension,176.0,95.0,82.0
+PT-0052,Karan Patil,44,Male,2025-05-09,Hypertension,159.0,95.0,
+PT-0053,Aditya Nair,43,Female,2025-11-05,Hypertension,140.0,95.0,94.0
+PT-0054,Arjun Verma,52,Female,2025-01-22,Hypertension,152.0,105.0,79.0
+PT-0055,Divya Gupta,34,Male,2025-11-08,Viral Fever,104.0,72.0,98.0
+PT-0056,Rahul Singh,47,Male,2025-07-09,Type 2 Diabetes,136.0,69.0,251.0
+PT-0056,Rahul Singh,47,Male,2025-08-27,Type 2 Diabetes,111.0,80.0,293.0
+PT-0057,Karan Singh,31,Female,2025-09-09,Common Cold,111.0,87.0,80.0
+PT-0057,Karan Singh,31,Female,2025-11-06,Viral Fever,111.0,76.0,82.0
+PT-0057,Karan Singh,31,Female,2025-12-07,Common Cold,,,104.0
+PT-0058,Pooja Dubey,47,Female,2025-09-03,Type 2 Diabetes,104.0,69.0,314.0
+PT-0058,Pooja Dubey,47,Female,2025-11-13,Type 2 Diabetes,122.0,69.0,183.0
+PT-0059,Meera Mishra,43,Male,2025-03-24,Migraine,118.0,67.0,87.0
+PT-0060,Karan Dubey,33,Male,2025-03-28,Asthma,136.0,66.0,80.0
+PT-0060,Karan Dubey,33,Male,2025-06-23,Asthma,136.0,78.0,106.0
+PT-0061,Kavya Nair,44,Female,2025-12-19,Viral Fever,129.0,71.0,113.0
+PT-0062,Manish Khan,9,Female,2025-06-26,Type 2 Diabetes,106.0,75.0,269.0
+PT-0062,Manish Khan,9,Female,2025-08-13,Gastritis,118.0,77.0,90.0
+PT-0062,Manish Khan,9,Female,2025-10-07,Common Cold,132.0,79.0,131.0
+PT-0063,Pooja Singh,68,Male,2025-06-30,Type 2 Diabetes,131.0,84.0,223.0
+PT-0064,Amit Kulkarni,27,Unknown,2025-07-26,Viral Fever,135.0,71.0,
+PT-0064,Amit Kulkarni,27,Female,2025-08-18,Viral Fever,107.0,69.0,100.0
+PT-0064,Amit Kulkarni,27,Female,2025-10-14,Viral Fever,138.0,81.0,107.0
+PT-0065,Vivaan Yadav,50,Female,2025-09-21,Type 2 Diabetes,120.0,70.0,307.0
+PT-0066,Riya More,33,Female,2025-06-03,Hypertension,156.0,106.0,101.0
+PT-0066,Riya More,33,Female,2025-06-20,Hypertension,171.0,92.0,112.0
+PT-0066,Riya More,33,Female,2025-07-25,Hypertension,137.0,103.0,87.0
+PT-0067,Anaya Singh,65,Female,2025-11-10,Hypertension,180.0,89.0,110.0
+PT-0068,Sneha Yadav,57,Female,2025-08-24,Viral Fever,130.0,71.0,92.0
+PT-0068,Sneha Yadav,57,Female,2025-10-05,Anaemia,131.0,75.0,97.0
+PT-0068,Sneha Yadav,57,Female,2025-11-24,Viral Fever,109.0,74.0,93.0
+PT-0069,Kavya Nair,18,Male,2025-10-03,Migraine,137.0,72.0,78.0
+PT-0070,Vivaan Gupta,43,Female,2025-08-30,Type 2 Diabetes,100.0,82.0,
+PT-0071,Manish Nair,35,Female,2025-02-15,Common Cold,111.0,78.0,134.0
+PT-0071,Manish Nair,35,Female,2025-04-20,Hypertension,154.0,103.0,134.0
+PT-0072,Rahul Mishra,20,Female,2025-03-10,Viral Fever,,,116.0
+PT-0072,Rahul Mishra,20,Female,2025-04-16,Viral Fever,112.0,70.0,127.0
+PT-0072,Rahul Mishra,20,Female,2025-07-04,Viral Fever,111.0,69.0,95.0
+PT-0072,Rahul Mishra,20,Female,2025-07-18,Viral Fever,121.0,74.0,91.0
+PT-0073,Karan Mishra,62,Female,2025-06-09,Type 2 Diabetes,123.0,84.0,206.0
+PT-0073,Karan Mishra,62,Female,2025-08-23,Type 2 Diabetes,123.0,78.0,287.0
+PT-0073,Karan Mishra,62,Female,2025-10-07,Type 2 Diabetes,133.0,87.0,169.0
+PT-0074,Aarav Shah,45,Male,2025-03-18,Gastritis,137.0,80.0,132.0
+PT-0074,Aarav Shah,45,Male,2025-04-08,Gastritis,,,121.0
+PT-0075,Anaya Shah,63,Male,2025-06-26,Hypertension,,,93.0
+PT-0076,Meera Yadav,35,Female,2025-07-15,Common Cold,134.0,69.0,82.0
+PT-0077,Karan Yadav,69,Male,2025-06-02,Viral Fever,114.0,72.0,97.0
+PT-0077,Karan Yadav,69,Male,2025-07-21,Viral Fever,101.0,72.0,79.0
+PT-0077,Karan Yadav,69,Male,2025-10-19,Viral Fever,125.0,79.0,109.0
+PT-0078,Arjun Patil,78,Female,2025-10-22,Type 2 Diabetes,120.0,72.0,186.0
+PT-0079,Neha Gupta,82,Male,2025-08-07,Hypertension,176.0,106.0,125.0
+PT-0079,Neha Gupta,82,Male,2025-10-13,Hypertension,159.0,90.0,90.0
+PT-0080,Sneha Kulkarni,51,Male,2025-01-30,Gastritis,124.0,72.0,88.0
+PT-0080,Sneha Kulkarni,51,Male,2025-02-23,Gastritis,103.0,73.0,118.0
+PT-0080,Sneha Kulkarni,51,Male,2025-03-18,Gastritis,121.0,74.0,88.0
+PT-0081,Aarav Dubey,36,Male,2025-05-03,Common Cold,134.0,85.0,94.0
+PT-0082,Karan Mishra,1,Female,2025-08-29,Hypertension,161.0,86.0,122.0
+PT-0082,Karan Mishra,1,Female,2025-09-14,Viral Fever,112.0,75.0,99.0
+PT-0083,Sneha Mishra,50,Female,2025-11-25,Viral Fever,134.0,80.0,133.0
+PT-0084,Anaya More,51,Male,2025-12-09,Type 2 Diabetes,108.0,85.0,167.0
+PT-0084,Anaya More,43,Male,2025-12-24,Type 2 Diabetes,123.0,66.0,318.0
+PT-0085,Neha More,53,Female,2025-05-27,Type 2 Diabetes,111.0,68.0,284.0
+PT-0085,Neha More,53,Female,2025-07-10,Type 2 Diabetes,116.0,76.0,251.0
+PT-0086,Amit Nair,34,Female,2025-12-23,Migraine,102.0,67.0,99.0
+PT-0087,Aditya Singh,16,Unknown,2025-08-11,Viral Fever,133.0,66.0,88.0
+PT-0087,Aditya Singh,16,Male,2025-09-28,Viral Fever,134.0,83.0,
+PT-0088,Isha Yadav,13,Male,2025-07-23,Hypertension,178.0,102.0,99.0
+PT-0088,Isha Yadav,13,Male,2025-08-16,Anaemia,127.0,72.0,96.0
+PT-0088,Isha Yadav,13,Male,2025-10-10,Anaemia,114.0,76.0,102.0
+PT-0089,Sneha Mishra,56,Male,2025-02-12,Common Cold,124.0,75.0,81.0
+PT-0089,Sneha Mishra,56,Male,2025-02-26,Viral Fever,105.0,70.0,103.0
+PT-0089,Sneha Mishra,56,Male,2025-03-25,Common Cold,138.0,84.0,130.0
+PT-0090,Amit Sharma,43,Female,2025-10-14,Hypertension,145.0,106.0,85.0
+PT-0090,Amit Sharma,63,Female,2025-12-01,Hypertension,144.0,87.0,102.0
+PT-0091,Arjun Kulkarni,57,Male,2025-09-11,Hypertension,143.0,94.0,135.0
+PT-0091,Arjun Kulkarni,57,Male,2025-11-06,Hypertension,156.0,98.0,94.0
+PT-0091,Arjun Kulkarni,57,Male,2025-12-15,Hypertension,160.0,95.0,122.0
+PT-0092,Aarav Patil,18,Female,2025-07-21,Common Cold,111.0,86.0,135.0
+PT-0093,Isha More,27,Female,2025-03-13,Viral Fever,127.0,77.0,103.0
+PT-0093,Isha More,27,Female,2025-06-09,Viral Fever,123.0,87.0,81.0
+PT-0094,Neha Verma,72,Male,2025-11-27,Hypertension,141.0,85.0,91.0
+PT-0095,Riya Verma,9,Male,2025-07-20,Common Cold,130.0,68.0,101.0
+PT-0095,Riya Verma,9,Male,2025-08-17,Common Cold,129.0,71.0,97.0
+PT-0096,Vivaan Patil,25,Female,2025-06-03,Viral Fever,106.0,86.0,134.0
+PT-0097,Divya More,63,Female,2025-07-27,Hypertension,160.0,85.0,103.0
+PT-0098,Vivaan Yadav,67,Male,2025-02-02,Type 2 Diabetes,123.0,75.0,267.0
+PT-0099,Meera Yadav,1,Female,2025-11-09,Common Cold,129.0,84.0,127.0
+PT-0100,Rohan Singh,57,Male,2025-05-03,Type 2 Diabetes,,,280.0
+PT-0101,Divya Mishra,13,Female,2025-12-22,Asthma,131.0,74.0,86.0
+PT-0102,Sneha Jadhav,21,Female,2025-09-06,Asthma,135.0,81.0,101.0
+PT-0102,Sneha Jadhav,21,Female,2025-11-12,Asthma,105.0,83.0,125.0
+PT-0103,Amit More,56,Female,2025-09-11,Type 2 Diabetes,117.0,82.0,288.0
+PT-0103,Amit More,56,Female,2025-11-20,Type 2 Diabetes,115.0,74.0,265.0
+PT-0104,Kavya Verma,49,Male,2025-03-02,Hypertension,175.0,98.0,114.0
+PT-0104,Kavya Verma,49,Male,2025-04-11,Common Cold,138.0,82.0,95.0
+PT-0105,Meera Yadav,50,Male,2025-07-30,Asthma,108.0,72.0,120.0
+PT-0106,Aditya Dubey,28,Female,2025-10-23,Common Cold,104.0,85.0,100.0
+PT-0106,Aditya Dubey,28,Female,2025-12-23,Common Cold,100.0,88.0,121.0
+PT-0107,Neha Gupta,40,Female,2025-09-11,Gastritis,136.0,80.0,132.0
+PT-0107,Neha Gupta,40,Female,2025-09-30,Gastritis,110.0,79.0,75.0
+PT-0107,Neha Gupta,40,Female,2025-11-08,Gastritis,105.0,85.0,91.0
+PT-0108,Isha Kulkarni,17,Male,2025-11-17,Common Cold,106.0,65.0,
+PT-0109,Amit Kulkarni,10,Male,2025-03-03,Asthma,130.0,67.0,99.0
+PT-0109,Amit Kulkarni,10,Male,2025-03-30,Asthma,119.0,69.0,124.0
+PT-0109,Amit Kulkarni,10,Male,2025-05-01,Asthma,110.0,79.0,121.0
+PT-0110,Anaya Verma,32,Female,2025-02-14,Type 2 Diabetes,122.0,78.0,185.0
+PT-0110,Anaya Verma,32,Female,2025-04-04,Migraine,138.0,88.0,124.0
+PT-0110,Anaya Verma,32,Female,2025-05-26,Migraine,118.0,85.0,125.0
+PT-0111,Pooja Patil,36,Male,2025-01-07,Migraine,126.0,76.0,
+PT-0111,Pooja Patil,36,Male,2025-01-30,Viral Fever,113.0,66.0,135.0
+PT-0112,Arjun Sharma,72,Female,2025-07-25,Hypertension,169.0,104.0,92.0
+PT-0112,Arjun Sharma,72,Female,2025-09-16,Hypertension,144.0,102.0,100.0
+PT-0113,Meera Verma,30,Male,2025-08-11,Common Cold,107.0,65.0,119.0
+PT-0114,Pooja Sharma,1,Female,2025-05-13,Viral Fever,107.0,65.0,126.0
+PT-0114,Pooja Sharma,1,Female,2025-06-30,Viral Fever,104.0,80.0,107.0
+PT-0115,Vivaan Dubey,19,Female,2025-10-21,Viral Fever,100.0,66.0,90.0
+PT-0116,Riya Verma,27,Male,2025-01-19,Viral Fever,115.0,78.0,92.0
+PT-0117,Vivaan Sharma,1,Male,2025-09-22,Migraine,119.0,75.0,110.0
+PT-0118,Arjun Patil,34,Female,2025-06-05,Hypertension,147.0,108.0,84.0
+PT-0118,Arjun Patil,34,Female,2025-08-10,Viral Fever,121.0,65.0,129.0
+PT-0119,Amit Verma,67,Male,2025-03-14,Hypertension,149.0,101.0,119.0
+PT-0119,Amit Verma,67,Male,2025-05-25,Hypertension,167.0,89.0,
+PT-0119,Amit Verma,67,Male,2025-08-02,Hypertension,151.0,95.0,119.0
+PT-0119,Amit Verma,67,Male,2025-09-25,Hypertension,139.0,91.0,124.0
+PT-0119,Amit Verma,67,Male,2025-10-28,Hypertension,164.0,95.0,82.0
+PT-0120,Karan Shah,33,Female,2025-03-03,Viral Fever,102.0,71.0,84.0
+PT-0121,Divya Verma,30,Female,2025-03-31,Anaemia,135.0,72.0,
+PT-0122,Meera Singh,57,Male,2025-04-24,Type 2 Diabetes,123.0,86.0,299.0
+PT-0122,Meera Singh,57,Male,2025-05-17,Type 2 Diabetes,128.0,69.0,234.0
+PT-0122,Meera Singh,57,Male,2025-06-05,Type 2 Diabetes,136.0,78.0,277.0
+PT-0124,Divya Yadav,46,Female,2025-09-27,Viral Fever,130.0,82.0,97.0
+PT-0125,Kavya Verma,70,Male,2025-05-24,Hypertension,157.0,109.0,85.0
+PT-0125,Kavya Verma,70,Unknown,2025-07-08,Hypertension,138.0,109.0,111.0
+PT-0125,Kavya Verma,70,Male,2025-09-05,Hypertension,172.0,95.0,133.0
+PT-0125,Kavya Verma,43,Male,2025-11-03,Hypertension,166.0,102.0,86.0
+PT-0126,Anaya Patil,57,Male,2025-01-11,Type 2 Diabetes,112.0,69.0,195.0
+PT-0126,Anaya Patil,57,Male,2025-02-01,Type 2 Diabetes,109.0,68.0,168.0
+PT-0127,Kavya Khan,21,Male,2025-08-12,Asthma,111.0,87.0,89.0
+PT-0127,Kavya Khan,21,Male,2025-10-13,Asthma,108.0,70.0,135.0
+PT-0128,Kavya Gupta,64,Female,2025-11-10,Type 2 Diabetes,106.0,80.0,234.0
+PT-0128,Kavya Gupta,64,Female,2025-12-24,Type 2 Diabetes,105.0,87.0,264.0
+PT-0129,Rahul More,51,Male,2025-01-25,Hypertension,145.0,98.0,131.0
+PT-0129,Rahul More,51,Male,2025-03-24,Hypertension,171.0,105.0,85.0
+PT-0129,Rahul More,51,Male,2025-04-16,Hypertension,155.0,93.0,79.0
+PT-0130,Riya Shah,19,Male,2025-10-08,Anaemia,130.0,87.0,102.0
+PT-0130,Riya Shah,19,Male,2025-12-16,Gastritis,112.0,78.0,117.0
+PT-0131,Anaya Sharma,69,Female,2025-07-04,Hypertension,153.0,106.0,87.0
+PT-0132,Manish Dubey,43,Female,2025-08-31,Hypertension,165.0,100.0,80.0
+PT-0132,Manish Dubey,59,Female,2025-10-07,Hypertension,146.0,99.0,91.0
+PT-0132,Manish Dubey,59,Female,2025-12-19,Hypertension,171.0,86.0,123.0
+PT-0133,Arjun Yadav,41,Unknown,2025-07-18,Viral Fever,130.0,74.0,100.0
+PT-0133,Arjun Yadav,41,Male,2025-10-04,Common Cold,111.0,70.0,126.0
+PT-0134,Anaya Verma,43,Male,2025-08-11,Type 2 Diabetes,138.0,73.0,167.0
+PT-0134,Anaya Verma,43,Male,2025-10-13,Type 2 Diabetes,117.0,81.0,153.0
+PT-0134,Anaya Verma,43,Male,2025-11-10,Type 2 Diabetes,136.0,83.0,177.0
+PT-0134,Anaya Verma,43,Male,2025-12-30,Type 2 Diabetes,124.0,85.0,296.0
+PT-0135,Aditya Verma,41,Female,2025-06-19,Hypertension,152.0,96.0,96.0
+PT-0136,Meera Kulkarni,64,Female,2025-12-17,Hypertension,154.0,108.0,124.0
+PT-0137,Rohan Gupta,28,Female,2025-07-28,Common Cold,110.0,67.0,120.0
+PT-0138,Sneha Jadhav,30,Unknown,2025-04-13,Hypertension,180.0,91.0,98.0
+PT-0139,Rahul Verma,59,Male,2025-11-01,Viral Fever,122.0,76.0,128.0
+PT-0140,Vivaan Kulkarni,46,Female,2025-10-20,Hypertension,178.0,91.0,116.0
+PT-0141,Meera Patil,58,Male,2025-03-09,Type 2 Diabetes,114.0,73.0,314.0
+PT-0141,Meera Patil,58,Male,2025-05-16,Type 2 Diabetes,116.0,71.0,227.0
+PT-0142,Riya Shah,34,Female,2025-11-01,Type 2 Diabetes,130.0,67.0,220.0
+PT-0142,Riya Shah,34,Female,2025-12-20,Type 2 Diabetes,112.0,69.0,164.0
+PT-0143,Meera More,30,Female,2025-08-03,Common Cold,112.0,75.0,118.0
+PT-0144,Aarav Patil,9,Male,2025-10-13,Viral Fever,116.0,88.0,135.0
+PT-0144,Aarav Patil,9,Male,2025-11-07,Viral Fever,126.0,75.0,91.0
+PT-0145,Pooja Singh,1,Male,2025-04-10,Gastritis,126.0,66.0,83.0
+PT-0145,Pooja Singh,1,Male,2025-06-06,Gastritis,111.0,67.0,96.0
+PT-0146,Kavya Kulkarni,36,Male,2025-04-18,Asthma,131.0,67.0,114.0
+PT-0146,Kavya Kulkarni,36,Male,2025-06-25,Asthma,124.0,65.0,109.0
+PT-0147,Divya Verma,58,Male,2025-01-03,Migraine,122.0,74.0,81.0
+PT-0148,Manish Sharma,11,Male,2025-01-24,Asthma,133.0,84.0,102.0
+PT-0149,Sneha Gupta,5,Male,2025-07-26,Anaemia,113.0,88.0,112.0
+PT-0149,Sneha Gupta,5,Male,2025-08-24,Anaemia,116.0,82.0,113.0
+PT-0149,Sneha Gupta,5,Male,2025-09-20,Anaemia,,,99.0
+PT-0149,Sneha Gupta,5,Male,2025-12-13,Anaemia,100.0,74.0,117.0
+PT-0150,Aarav Gupta,56,Male,2025-02-23,Hypertension,141.0,100.0,113.0
+PT-0150,Aarav Gupta,56,Male,2025-04-11,Hypertension,153.0,90.0,110.0
+PT-0151,Karan Yadav,21,Male,2025-02-26,Common Cold,104.0,88.0,132.0
+PT-0151,Karan Yadav,21,Male,2025-04-10,Common Cold,103.0,68.0,130.0
+PT-0152,Rahul Jadhav,36,Female,2025-03-01,Viral Fever,110.0,75.0,132.0
+PT-0152,Rahul Jadhav,36,Female,2025-04-18,Type 2 Diabetes,125.0,77.0,219.0
+PT-0153,Kavya Dubey,15,Male,2025-01-31,Gastritis,136.0,86.0,86.0
+PT-0154,Meera Shah,4,Male,2025-09-07,Asthma,102.0,67.0,116.0
+PT-0154,Meera Shah,4,Male,2025-09-22,Asthma,133.0,81.0,
+PT-0155,Divya Singh,27,Male,2025-03-22,Viral Fever,104.0,80.0,90.0
+PT-0156,Aditya Jadhav,44,Male,2025-07-13,Type 2 Diabetes,129.0,79.0,172.0
+PT-0156,Aditya Jadhav,44,Male,2025-09-22,Type 2 Diabetes,101.0,68.0,255.0
+PT-0157,Aditya Sharma,49,Unknown,2025-10-15,Viral Fever,103.0,72.0,96.0
+PT-0157,Aditya Sharma,49,Female,2025-12-14,Type 2 Diabetes,122.0,85.0,290.0
+PT-0158,Meera Sharma,36,Male,2025-07-29,Type 2 Diabetes,112.0,71.0,250.0
+PT-0158,Meera Sharma,36,Male,2025-10-09,Type 2 Diabetes,,,312.0
+PT-0159,Arjun Sharma,16,Female,2025-01-25,Viral Fever,132.0,70.0,121.0
+PT-0160,Riya Nair,23,Female,2025-07-16,Viral Fever,121.0,74.0,126.0
+PT-0160,Riya Nair,23,Female,2025-08-16,Viral Fever,120.0,87.0,87.0
+PT-0161,Divya Mishra,43,Male,2025-12-22,Common Cold,130.0,83.0,118.0
+PT-0162,Amit Singh,30,Male,2025-03-16,Common Cold,110.0,74.0,84.0
+PT-0163,Riya Mishra,44,Female,2025-12-12,Hypertension,159.0,92.0,119.0
+PT-0164,Vivaan More,30,Female,2025-01-28,Viral Fever,128.0,72.0,123.0
+PT-0164,Vivaan More,30,Female,2025-03-07,Viral Fever,111.0,70.0,99.0
+PT-0164,Vivaan More,30,Female,2025-05-14,Viral Fever,137.0,73.0,96.0
+PT-0164,Vivaan More,30,Female,2025-06-16,Viral Fever,119.0,80.0,79.0
+PT-0164,Vivaan More,30,Female,2025-09-05,Viral Fever,132.0,70.0,109.0
+PT-0165,Sneha Patil,54,Female,2025-04-22,Asthma,107.0,86.0,103.0
+PT-0166,Vivaan Shah,17,Female,2025-02-28,Migraine,123.0,81.0,106.0
+PT-0167,Pooja Gupta,42,Male,2025-10-03,Gastritis,127.0,68.0,109.0
+PT-0168,Anaya Nair,55,Male,2025-06-19,Common Cold,116.0,82.0,
+PT-0169,Pooja Nair,17,Female,2025-12-11,Viral Fever,104.0,88.0,119.0
+PT-0170,Riya Nair,40,Male,2025-12-18,Migraine,124.0,77.0,105.0
+PT-0171,Vivaan Gupta,54,Female,2025-03-15,Hypertension,135.0,102.0,82.0
+PT-0171,Vivaan Gupta,54,Female,2025-03-29,Hypertension,140.0,94.0,122.0
+PT-0171,Vivaan Gupta,54,Female,2025-05-09,Hypertension,144.0,90.0,
+PT-0171,Vivaan Gupta,54,Female,2025-06-16,Hypertension,138.0,109.0,116.0
+PT-0171,Vivaan Gupta,54,Female,2025-08-06,Hypertension,147.0,108.0,135.0
+PT-0172,Amit Khan,33,Male,2025-11-14,Type 2 Diabetes,131.0,79.0,307.0
+PT-0173,Karan Verma,35,Female,2025-06-10,Type 2 Diabetes,117.0,76.0,234.0
+PT-0174,Arjun Verma,21,Female,2025-02-25,Viral Fever,134.0,71.0,121.0
+PT-0174,Arjun Verma,21,Female,2025-03-20,Gastritis,137.0,71.0,110.0
+PT-0175,Karan Gupta,9,Male,2025-04-25,Asthma,132.0,81.0,100.0
+PT-0176,Rohan Shah,50,Male,2025-11-11,Type 2 Diabetes,128.0,70.0,294.0
+PT-0177,Neha Kulkarni,43,Male,2025-07-09,Migraine,124.0,80.0,131.0
+PT-0178,Arjun Yadav,42,Female,2025-09-24,Anaemia,137.0,82.0,99.0
+PT-0179,Vivaan Sharma,35,Female,2025-04-25,Asthma,131.0,80.0,107.0
+PT-0180,Rahul Nair,52,Male,2025-05-24,Hypertension,145.0,96.0,117.0
+PT-0180,Rahul Nair,52,Male,2025-07-30,Hypertension,165.0,106.0,105.0
+PT-0181,Anaya Patil,56,Male,2025-10-31,Hypertension,137.0,103.0,78.0
+PT-0182,Meera Verma,31,Female,2025-10-16,Migraine,128.0,84.0,130.0
+PT-0182,Meera Verma,31,Female,2025-11-20,Migraine,137.0,70.0,85.0
+PT-0183,Amit Jadhav,45,Male,2025-04-14,Asthma,111.0,80.0,131.0
+PT-0184,Rohan Khan,42,Male,2025-10-04,Gastritis,123.0,66.0,89.0
+PT-0184,Rohan Khan,42,Male,2025-12-05,Viral Fever,116.0,80.0,133.0
+PT-0185,Vivaan Verma,16,Male,2025-01-04,Asthma,124.0,85.0,119.0
+PT-0185,Vivaan Verma,16,Male,2025-03-11,Asthma,127.0,85.0,91.0
+PT-0185,Vivaan Verma,16,Male,2025-06-05,Asthma,125.0,71.0,110.0
+PT-0186,Isha Jadhav,31,Female,2025-06-07,Viral Fever,107.0,88.0,103.0
+PT-0187,Sneha Kulkarni,46,Male,2025-11-22,Hypertension,165.0,104.0,80.0
+PT-0188,Meera Dubey,61,Male,2025-07-16,Hypertension,153.0,107.0,135.0
+PT-0188,Meera Dubey,61,Male,2025-10-01,Hypertension,177.0,110.0,87.0
+PT-0189,Neha Nair,27,Male,2025-12-02,Viral Fever,125.0,76.0,100.0
+PT-0190,Amit Sharma,39,Male,2025-10-09,Type 2 Diabetes,137.0,76.0,220.0
+PT-0190,Amit Sharma,39,Male,2025-11-16,Type 2 Diabetes,100.0,73.0,254.0
+PT-0191,Meera Jadhav,47,Female,2025-10-22,Type 2 Diabetes,124.0,83.0,212.0
+PT-0192,Anaya Singh,76,Male,2025-05-13,Common Cold,120.0,78.0,108.0
+PT-0192,Anaya Singh,76,Male,2025-06-29,Common Cold,104.0,82.0,105.0
+PT-0193,Karan Patil,48,Male,2025-04-13,Hypertension,151.0,91.0,87.0
+PT-0193,Karan Patil,48,Male,2025-06-11,Hypertension,140.0,106.0,114.0
+PT-0194,Anaya Dubey,29,Female,2025-06-11,Migraine,132.0,73.0,89.0
+PT-0195,Meera Singh,1,Male,2025-07-21,Common Cold,129.0,75.0,75.0
+PT-0195,Meera Singh,1,Male,2025-09-21,Viral Fever,116.0,70.0,90.0
+PT-0196,Karan Jadhav,54,Female,2025-09-13,Migraine,123.0,77.0,103.0
+PT-0197,Aditya Dubey,47,Male,2025-05-01,Type 2 Diabetes,109.0,88.0,271.0
+PT-0197,Aditya Dubey,47,Male,2025-06-06,Type 2 Diabetes,133.0,82.0,274.0
+PT-0197,Aditya Dubey,47,Male,2025-07-22,Type 2 Diabetes,110.0,66.0,215.0
+PT-0198,Arjun Verma,29,Female,2025-07-04,Viral Fever,126.0,68.0,130.0
+PT-0199,Karan Mishra,23,Female,2025-12-11,Asthma,105.0,77.0,104.0
+PT-0200,Divya Jadhav,26,Female,2025-11-10,Common Cold,121.0,72.0,
+PT-0200,Divya Jadhav,26,Female,2025-12-28,Common Cold,123.0,88.0,
+PT-0201,Riya Patil,44,Female,2025-12-25,Hypertension,139.0,100.0,76.0
+PT-0202,Kavya More,44,Male,2025-11-13,Common Cold,115.0,88.0,103.0
+PT-0203,Karan Sharma,37,Female,2025-06-16,Viral Fever,108.0,87.0,112.0
+PT-0203,Karan Sharma,37,Female,2025-09-10,Viral Fever,134.0,72.0,103.0
+PT-0203,Karan Sharma,37,Female,2025-11-09,Viral Fever,100.0,81.0,97.0
+PT-0204,Aarav Khan,39,Unknown,2025-09-02,Viral Fever,114.0,65.0,87.0
+PT-0204,Aarav Khan,39,Female,2025-11-26,Viral Fever,124.0,72.0,80.0
+PT-0205,Rohan Shah,42,Female,2025-09-30,Viral Fever,118.0,68.0,114.0
+PT-0206,Karan Singh,11,Female,2025-01-10,Common Cold,118.0,73.0,120.0
+PT-0207,Rahul Mishra,63,Female,2025-09-13,Hypertension,156.0,87.0,78.0
+PT-0207,Rahul Mishra,63,Female,2025-11-16,Hypertension,,,127.0
+PT-0208,Kavya Mishra,66,Male,2025-08-15,Type 2 Diabetes,112.0,79.0,283.0
+PT-0209,Aarav Patil,75,Male,2025-01-22,Viral Fever,119.0,71.0,131.0
+PT-0209,Aarav Patil,75,Male,2025-03-04,Hypertension,,,112.0
+PT-0210,Vivaan Dubey,24,Male,2025-10-25,Viral Fever,115.0,70.0,80.0
+PT-0210,Vivaan Dubey,24,Male,2025-11-15,Common Cold,106.0,69.0,89.0
+PT-0211,Rohan Mishra,36,Female,2025-01-11,Common Cold,116.0,66.0,120.0
+PT-0211,Rohan Mishra,36,Female,2025-04-06,Common Cold,111.0,82.0,95.0
+PT-0211,Rohan Mishra,36,Female,2025-05-25,Asthma,128.0,74.0,109.0
+PT-0212,Riya More,33,Female,2025-01-10,Type 2 Diabetes,120.0,88.0,318.0
+PT-0212,Riya More,33,Female,2025-02-17,Type 2 Diabetes,118.0,75.0,314.0
+PT-0212,Riya More,33,Female,2025-03-17,Type 2 Diabetes,102.0,69.0,158.0
+PT-0213,Isha Nair,54,Female,2025-09-27,Viral Fever,114.0,84.0,75.0
+PT-0213,Isha Nair,54,Female,2025-12-12,Gastritis,123.0,82.0,127.0
+PT-0214,Meera Singh,48,Female,2025-02-06,Type 2 Diabetes,106.0,88.0,286.0
+PT-0214,Meera Singh,48,Female,2025-03-16,Gastritis,135.0,88.0,122.0
+PT-0215,Kavya Singh,9,Male,2025-04-03,Viral Fever,134.0,84.0,134.0
+PT-0216,Riya Jadhav,41,Female,2025-07-31,Viral Fever,136.0,82.0,99.0
+PT-0216,Riya Jadhav,41,Female,2025-09-29,Viral Fever,118.0,84.0,108.0
+PT-0216,Riya Jadhav,41,Female,2025-11-20,Viral Fever,101.0,87.0,133.0
+PT-0217,Isha Yadav,50,Female,2025-05-08,Type 2 Diabetes,105.0,83.0,295.0
+PT-0217,Isha Yadav,50,Female,2025-05-31,Type 2 Diabetes,131.0,87.0,302.0
+PT-0217,Isha Yadav,50,Female,2025-06-18,Type 2 Diabetes,121.0,76.0,256.0
+PT-0217,Isha Yadav,50,Female,2025-07-31,Type 2 Diabetes,103.0,74.0,231.0
+PT-0218,Riya Khan,42,Male,2025-12-11,Viral Fever,132.0,67.0,102.0
+PT-0219,Aditya Shah,47,Male,2025-05-15,Type 2 Diabetes,127.0,87.0,184.0
+PT-0219,Aditya Shah,47,Male,2025-08-08,Type 2 Diabetes,136.0,71.0,212.0
+PT-0220,Pooja Shah,52,Female,2025-10-22,Common Cold,122.0,71.0,97.0
+PT-0220,Pooja Shah,52,Female,2025-12-14,Common Cold,109.0,79.0,134.0
+PT-0221,Anaya Khan,51,Male,2025-01-28,Common Cold,121.0,87.0,94.0
+PT-0222,Meera More,71,Male,2025-04-19,Type 2 Diabetes,116.0,82.0,309.0
+PT-0222,Meera More,71,Male,2025-05-05,Type 2 Diabetes,102.0,73.0,165.0
+PT-0222,Meera More,71,Male,2025-06-13,Type 2 Diabetes,100.0,67.0,319.0
+PT-0223,Kavya Nair,70,Female,2025-07-14,Gastritis,138.0,82.0,86.0
+PT-0224,Rohan Verma,39,Male,2025-09-29,Anaemia,110.0,65.0,118.0
+PT-0225,Sneha Yadav,34,Female,2025-11-17,Asthma,135.0,73.0,84.0
+PT-0226,Sneha Gupta,84,Male,2025-09-24,Asthma,136.0,69.0,94.0
+PT-0226,Sneha Gupta,84,Male,2025-12-04,Common Cold,137.0,82.0,130.0
+PT-0227,Aarav Singh,66,Female,2025-03-16,Common Cold,135.0,82.0,86.0
+PT-0227,Aarav Singh,66,Female,2025-04-17,Common Cold,128.0,88.0,84.0
+PT-0227,Aarav Singh,66,Female,2025-05-14,Common Cold,117.0,84.0,113.0
+PT-0227,Aarav Singh,66,Female,2025-06-26,Common Cold,108.0,81.0,120.0
+PT-0227,Aarav Singh,66,Female,2025-08-02,Viral Fever,114.0,66.0,123.0
+PT-0228,Arjun Yadav,11,Male,2025-04-14,Type 2 Diabetes,,,259.0
+PT-0228,Arjun Yadav,11,Male,2025-05-03,Migraine,125.0,84.0,108.0
+PT-0228,Arjun Yadav,11,Male,2025-07-13,Migraine,134.0,77.0,110.0
+PT-0229,Kavya Yadav,46,Female,2025-06-05,Hypertension,174.0,86.0,104.0
+PT-0230,Pooja Jadhav,32,Male,2025-10-27,Common Cold,120.0,79.0,86.0
+PT-0231,Sneha Yadav,64,Male,2025-12-21,Gastritis,105.0,68.0,115.0
+PT-0232,Anaya Gupta,12,Female,2025-09-19,Viral Fever,124.0,66.0,133.0
+PT-0232,Anaya Gupta,12,Female,2025-12-14,Gastritis,103.0,78.0,94.0
+PT-0233,Riya More,37,Male,2025-05-10,Asthma,,,113.0
+PT-0234,Divya Verma,59,Female,2025-08-15,Hypertension,135.0,92.0,114.0
+PT-0234,Divya Verma,59,Female,2025-09-04,Hypertension,176.0,96.0,84.0
+PT-0235,Aditya More,22,Male,2025-04-02,Gastritis,129.0,88.0,134.0
+PT-0236,Rahul Khan,73,Female,2025-07-14,Common Cold,108.0,68.0,96.0
+PT-0237,Neha More,56,Male,2025-12-19,Hypertension,155.0,93.0,134.0
+PT-0238,Pooja Verma,41,Female,2025-04-03,Hypertension,142.0,85.0,115.0
+PT-0238,Pooja Verma,41,Female,2025-05-13,Anaemia,122.0,82.0,75.0
+PT-0239,Aarav Shah,64,Female,2025-02-28,Hypertension,171.0,104.0,128.0
+PT-0239,Aarav Shah,64,Female,2025-04-07,Hypertension,165.0,110.0,116.0
+PT-0239,Aarav Shah,64,Female,2025-06-21,Hypertension,169.0,95.0,125.0
+PT-0240,Aditya Gupta,43,Female,2025-12-14,Gastritis,122.0,67.0,92.0
+PT-0241,Arjun Jadhav,10,Female,2025-03-01,Common Cold,117.0,78.0,106.0
+PT-0243,Karan Khan,47,Female,2025-03-15,Type 2 Diabetes,113.0,88.0,267.0
+PT-0243,Karan Khan,47,Female,2025-06-03,Type 2 Diabetes,102.0,86.0,235.0
+PT-0243,Karan Khan,47,Female,2025-06-22,Type 2 Diabetes,101.0,83.0,313.0
+PT-0244,Amit Gupta,66,Female,2025-06-13,Hypertension,152.0,89.0,92.0
+PT-0245,Meera Khan,27,Female,2025-05-19,Migraine,,,114.0
+PT-0245,Meera Khan,43,Female,2025-08-10,Migraine,103.0,68.0,78.0
+PT-0246,Aarav Patil,31,Female,2025-06-09,Viral Fever,105.0,79.0,80.0
+PT-0246,Aarav Patil,31,Unknown,2025-07-05,Viral Fever,114.0,69.0,133.0
+PT-0247,Karan Singh,64,Female,2025-01-16,Hypertension,157.0,100.0,129.0
+PT-0247,Karan Singh,64,Female,2025-03-07,Hypertension,143.0,101.0,100.0
+PT-0248,Karan Sharma,26,Male,2025-09-30,Viral Fever,115.0,82.0,105.0
+PT-0248,Karan Sharma,26,Male,2025-10-22,Viral Fever,121.0,82.0,86.0
+PT-0249,Anaya Nair,53,Female,2025-08-16,Gastritis,138.0,77.0,106.0
+PT-0249,Anaya Nair,53,Female,2025-09-10,Gastritis,109.0,86.0,103.0
+PT-0250,Kavya Khan,45,Female,2025-12-15,Asthma,127.0,87.0,80.0
+PT-0251,Arjun Gupta,45,Female,2025-01-28,Viral Fever,101.0,72.0,119.0
+PT-0251,Arjun Gupta,45,Female,2025-03-23,Viral Fever,111.0,80.0,87.0
+PT-0251,Arjun Gupta,45,Female,2025-05-22,Type 2 Diabetes,104.0,85.0,186.0
+PT-0251,Arjun Gupta,45,Female,2025-07-30,Type 2 Diabetes,129.0,87.0,309.0
+PT-0252,Amit Patil,45,Female,2025-04-26,Viral Fever,115.0,87.0,101.0
+PT-0253,Manish Nair,9,Male,2025-12-20,Anaemia,105.0,81.0,90.0
+PT-0254,Aditya Jadhav,23,Female,2025-06-25,Common Cold,132.0,80.0,101.0
+PT-0254,Aditya Jadhav,23,Female,2025-08-15,Common Cold,119.0,88.0,78.0
+PT-0255,Riya Dubey,89,Male,2025-02-12,Hypertension,152.0,93.0,114.0
+PT-0256,Kavya Sharma,52,Male,2025-11-06,Gastritis,123.0,70.0,125.0
+PT-0257,Amit Yadav,51,Male,2025-11-01,Hypertension,,,121.0
+PT-0257,Amit Yadav,51,Male,2025-12-11,Hypertension,142.0,86.0,104.0
+PT-0258,Meera Shah,54,Male,2025-07-19,Hypertension,168.0,98.0,93.0
+PT-0259,Aditya Khan,61,Male,2025-09-30,Common Cold,121.0,73.0,126.0
+PT-0260,Kavya Patil,28,Unknown,2025-12-12,Common Cold,111.0,75.0,118.0
+PT-0261,Arjun Nair,59,Female,2025-05-26,Type 2 Diabetes,101.0,84.0,164.0
+PT-0262,Arjun Shah,34,Male,2025-11-06,Asthma,107.0,87.0,91.0
+PT-0263,Anaya Dubey,52,Female,2025-12-21,Common Cold,104.0,73.0,99.0
+PT-0264,Neha Mishra,44,Female,2025-05-16,Anaemia,125.0,70.0,81.0
+PT-0264,Neha Mishra,44,Female,2025-08-07,Hypertension,141.0,86.0,79.0
+PT-0264,Neha Mishra,44,Female,2025-10-17,Anaemia,100.0,66.0,92.0
+PT-0264,Neha Mishra,44,Female,2025-12-12,Asthma,125.0,88.0,109.0
+PT-0264,Neha Mishra,44,Female,2025-12-26,Anaemia,134.0,76.0,118.0
+PT-0265,Neha Shah,72,Female,2025-06-24,Type 2 Diabetes,112.0,70.0,248.0
+PT-0265,Neha Shah,72,Female,2025-08-15,Type 2 Diabetes,131.0,67.0,198.0
+PT-0266,Kavya Khan,54,Male,2025-02-02,Hypertension,163.0,85.0,96.0
+PT-0266,Kavya Khan,54,Male,2025-03-31,Hypertension,148.0,110.0,135.0
+PT-0267,Manish Dubey,72,Female,2025-08-30,Hypertension,135.0,90.0,132.0
+PT-0267,Manish Dubey,72,Female,2025-09-25,Hypertension,172.0,87.0,82.0
+PT-0268,Neha Mishra,47,Male,2025-04-14,Common Cold,136.0,82.0,95.0
+PT-0269,Rohan Verma,25,Male,2025-03-28,Asthma,128.0,72.0,83.0
+PT-0269,Rohan Verma,25,Male,2025-05-29,Asthma,105.0,65.0,86.0
+PT-0269,Rohan Verma,25,Male,2025-08-26,Asthma,108.0,71.0,115.0
+PT-0270,Kavya Shah,42,Male,2025-11-09,Viral Fever,105.0,85.0,97.0
+PT-0270,Kavya Shah,42,Male,2025-11-23,Viral Fever,106.0,84.0,130.0
+PT-0271,Manish Shah,27,Male,2025-03-18,Common Cold,110.0,86.0,78.0
+PT-0272,Sneha Nair,46,Female,2025-08-21,Hypertension,169.0,90.0,125.0
+PT-0273,Neha Gupta,46,Female,2025-06-16,Viral Fever,120.0,72.0,90.0
+PT-0273,Neha Gupta,46,Female,2025-07-25,Viral Fever,137.0,80.0,131.0
+PT-0274,Meera More,58,Female,2025-07-11,Hypertension,,,87.0
+PT-0275,Aarav Jadhav,46,Unknown,2025-08-23,Type 2 Diabetes,114.0,74.0,313.0
+PT-0275,Aarav Jadhav,46,Male,2025-11-18,Type 2 Diabetes,133.0,80.0,301.0
+PT-0276,Neha Verma,50,Female,2025-05-07,Hypertension,172.0,92.0,133.0
+PT-0276,Neha Verma,43,Female,2025-07-13,Hypertension,167.0,86.0,108.0
+PT-0276,Neha Verma,50,Female,2025-09-26,Hypertension,150.0,87.0,119.0
+PT-0277,Kavya Yadav,50,Male,2025-12-09,Type 2 Diabetes,136.0,88.0,266.0
+PT-0278,Arjun Kulkarni,59,Female,2025-07-09,Gastritis,124.0,87.0,108.0
+PT-0279,Rahul Kulkarni,29,Male,2025-02-11,Viral Fever,132.0,86.0,131.0
+PT-0279,Rahul Kulkarni,29,Male,2025-03-11,Viral Fever,123.0,76.0,116.0
+PT-0279,Rahul Kulkarni,29,Male,2025-06-04,Hypertension,142.0,105.0,122.0
+PT-0280,Aditya Mishra,83,Female,2025-08-05,Hypertension,158.0,96.0,106.0
+PT-0280,Aditya Mishra,83,Female,2025-10-18,Hypertension,158.0,110.0,87.0
+PT-0281,Divya Yadav,62,Male,2025-05-22,Type 2 Diabetes,131.0,69.0,283.0
+PT-0282,Sneha Shah,26,Male,2025-08-04,Viral Fever,104.0,65.0,128.0
+PT-0282,Sneha Shah,26,Male,2025-10-09,Viral Fever,133.0,82.0,104.0
+PT-0283,Vivaan Jadhav,56,Female,2025-07-10,Type 2 Diabetes,122.0,74.0,192.0
+PT-0284,Amit Shah,47,Male,2025-12-21,Hypertension,142.0,86.0,111.0
+PT-0285,Arjun Patil,61,Male,2025-06-26,Hypertension,169.0,90.0,82.0
+PT-0285,Arjun Patil,61,Male,2025-08-30,Hypertension,155.0,89.0,122.0
+PT-0286,Pooja Shah,56,Female,2025-10-21,Viral Fever,130.0,66.0,118.0
+PT-0286,Pooja Shah,56,Female,2025-12-13,Viral Fever,105.0,75.0,113.0
+PT-0287,Neha Verma,41,Male,2025-10-03,Common Cold,112.0,80.0,113.0
+PT-0288,Aditya Singh,4,Female,2025-07-10,Viral Fever,128.0,82.0,88.0
+PT-0289,Aarav Sharma,27,Female,2025-08-01,Common Cold,119.0,80.0,79.0
+PT-0289,Aarav Sharma,27,Female,2025-08-26,Common Cold,135.0,79.0,87.0
+PT-0289,Aarav Sharma,27,Female,2025-10-27,Common Cold,137.0,74.0,110.0
+PT-0290,Pooja Kulkarni,76,Male,2025-06-03,Type 2 Diabetes,126.0,70.0,315.0
+PT-0291,Vivaan Kulkarni,48,Male,2025-07-05,Type 2 Diabetes,116.0,85.0,180.0
+PT-0291,Vivaan Kulkarni,48,Male,2025-09-22,Type 2 Diabetes,137.0,66.0,231.0
+PT-0292,Kavya Shah,85,Male,2025-08-03,Viral Fever,118.0,81.0,107.0
+PT-0293,Aditya Dubey,26,Female,2025-12-17,Hypertension,172.0,96.0,75.0
+PT-0294,Manish Kulkarni,50,Female,2025-03-25,Hypertension,167.0,92.0,125.0
+PT-0294,Manish Kulkarni,50,Female,2025-05-31,Hypertension,143.0,85.0,97.0
+PT-0295,Manish Verma,25,Female,2025-06-05,Type 2 Diabetes,114.0,69.0,208.0
+PT-0296,Rohan Shah,67,Male,2025-02-27,Hypertension,162.0,86.0,81.0
+PT-0296,Rohan Shah,67,Male,2025-05-17,Hypertension,151.0,86.0,94.0
+PT-0297,Aarav Yadav,45,Male,2025-06-29,Common Cold,,,85.0
+PT-0298,Anaya Yadav,24,Male,2025-01-08,Asthma,118.0,70.0,121.0
+PT-0298,Anaya Yadav,24,Male,2025-02-18,Asthma,128.0,86.0,86.0
+PT-0298,Anaya Yadav,24,Male,2025-04-21,Asthma,126.0,68.0,82.0
+PT-0299,Kavya Verma,17,Female,2025-01-21,Viral Fever,118.0,79.0,118.0
+PT-0299,Kavya Verma,17,Female,2025-03-04,Viral Fever,104.0,80.0,86.0
+PT-0300,Sneha Yadav,35,Female,2025-12-04,Common Cold,125.0,87.0,122.0
+PT-0300,Sneha Yadav,35,Female,2025-12-26,Common Cold,138.0,77.0,89.0
+PT-0301,Amit Kulkarni,51,Female,2025-11-26,Hypertension,177.0,104.0,
+PT-0301,Amit Kulkarni,51,Female,2025-12-28,Hypertension,151.0,100.0,89.0
+PT-0302,Riya Mishra,39,Male,2025-09-13,Type 2 Diabetes,138.0,86.0,189.0
+PT-0302,Riya Mishra,39,Male,2025-10-09,Type 2 Diabetes,131.0,79.0,225.0
+PT-0302,Riya Mishra,39,Male,2025-12-24,Type 2 Diabetes,134.0,82.0,158.0
+PT-0303,Pooja More,28,Female,2025-04-01,Viral Fever,131.0,78.0,94.0
+PT-0304,Anaya Kulkarni,51,Female,2025-12-17,Common Cold,110.0,81.0,100.0
+PT-0305,Rohan Yadav,10,Unknown,2025-01-15,Asthma,122.0,88.0,123.0
+PT-0306,Rahul Shah,67,Female,2025-07-30,Type 2 Diabetes,115.0,72.0,301.0
+PT-0306,Rahul Shah,67,Female,2025-08-21,Type 2 Diabetes,110.0,65.0,159.0
+PT-0306,Rahul Shah,67,Female,2025-10-28,Type 2 Diabetes,130.0,83.0,231.0
+PT-0307,Amit Mishra,5,Male,2025-04-16,Viral Fever,119.0,76.0,87.0
+PT-0307,Amit Mishra,43,Male,2025-05-09,Viral Fever,119.0,83.0,126.0
+PT-0307,Amit Mishra,5,Male,2025-06-03,Asthma,136.0,81.0,102.0
+PT-0308,Arjun Yadav,20,Female,2025-06-03,Common Cold,125.0,73.0,117.0
+PT-0308,Arjun Yadav,20,Female,2025-06-19,Common Cold,113.0,86.0,92.0
+PT-0309,Rahul Nair,46,Female,2025-03-19,Common Cold,,,129.0
+PT-0310,Amit Gupta,39,Male,2025-11-04,Gastritis,112.0,65.0,126.0
+PT-0311,Meera Kulkarni,53,Male,2025-05-20,Viral Fever,111.0,85.0,121.0
+PT-0312,Sneha Dubey,54,Male,2025-06-02,Type 2 Diabetes,105.0,77.0,210.0
+PT-0313,Divya Kulkarni,54,Female,2025-02-16,Common Cold,137.0,88.0,126.0
+PT-0313,Divya Kulkarni,54,Female,2025-04-25,Common Cold,117.0,79.0,91.0
+PT-0314,Karan Yadav,26,Male,2025-08-05,Viral Fever,123.0,80.0,127.0
+PT-0315,Pooja More,38,Male,2025-12-10,Common Cold,107.0,82.0,129.0
+PT-0316,Karan Yadav,53,Female,2025-05-11,Type 2 Diabetes,119.0,71.0,262.0
+PT-0316,Karan Yadav,53,Female,2025-07-16,Type 2 Diabetes,131.0,80.0,235.0
+PT-0316,Karan Yadav,53,Female,2025-08-11,Type 2 Diabetes,132.0,67.0,257.0
+PT-0316,Karan Yadav,53,Female,2025-10-22,Type 2 Diabetes,128.0,85.0,150.0
+PT-0317,Amit Kulkarni,27,Male,2025-11-29,Asthma,120.0,79.0,130.0
+PT-0318,Pooja Jadhav,59,Female,2025-04-12,Hypertension,146.0,97.0,135.0
+PT-0318,Pooja Jadhav,59,Female,2025-04-28,Hypertension,175.0,92.0,104.0
+PT-0318,Pooja Jadhav,59,Female,2025-06-14,Hypertension,174.0,98.0,84.0
+PT-0319,Rahul Patil,53,Female,2025-08-21,Hypertension,180.0,91.0,135.0
+PT-0319,Rahul Patil,43,Female,2025-10-10,Hypertension,162.0,91.0,127.0
+PT-0319,Rahul Patil,53,Female,2025-11-17,Hypertension,144.0,85.0,91.0
+PT-0320,Neha Verma,33,Female,2025-11-28,Gastritis,120.0,87.0,118.0
+PT-0321,Karan Khan,33,Male,2025-01-27,Common Cold,138.0,86.0,75.0
+PT-0321,Karan Khan,33,Male,2025-04-15,Common Cold,108.0,82.0,112.0
+PT-0322,Arjun Mishra,45,Female,2025-08-28,Hypertension,180.0,101.0,84.0
+PT-0322,Arjun Mishra,45,Female,2025-09-25,Hypertension,166.0,93.0,134.0
+PT-0322,Arjun Mishra,45,Female,2025-11-14,Hypertension,168.0,95.0,132.0
+PT-0323,Vivaan Singh,1,Female,2025-03-18,Common Cold,116.0,70.0,102.0
+PT-0324,Rohan Verma,56,Female,2025-11-09,Type 2 Diabetes,110.0,88.0,294.0
+PT-0325,Manish Dubey,65,Male,2025-02-09,Anaemia,121.0,65.0,118.0
+PT-0325,Manish Dubey,65,Male,2025-04-14,Anaemia,101.0,67.0,128.0
+PT-0326,Rohan Dubey,30,Female,2025-01-03,Asthma,120.0,88.0,88.0
+PT-0326,Rohan Dubey,30,Female,2025-02-22,Asthma,135.0,84.0,80.0
+PT-0327,Aditya Patil,78,Male,2025-04-17,Hypertension,153.0,105.0,82.0
+PT-0328,Kavya Gupta,27,Female,2025-11-05,Common Cold,112.0,80.0,131.0
+PT-0329,Arjun Mishra,50,Female,2025-11-11,Hypertension,140.0,86.0,104.0
+PT-0329,Arjun Mishra,50,Female,2025-12-14,Hypertension,140.0,94.0,102.0
+PT-0330,Rahul Gupta,51,Male,2025-06-03,Hypertension,153.0,103.0,
+PT-0330,Rahul Gupta,51,Male,2025-06-22,Hypertension,161.0,88.0,117.0
+PT-0330,Rahul Gupta,51,Male,2025-08-20,Hypertension,167.0,85.0,122.0
+PT-0331,Riya Verma,38,Female,2025-06-02,Common Cold,116.0,75.0,88.0
+PT-0331,Riya Verma,38,Female,2025-06-26,Asthma,100.0,77.0,75.0
+PT-0331,Riya Verma,38,Female,2025-09-09,Common Cold,131.0,74.0,119.0
+PT-0331,Riya Verma,38,Female,2025-10-31,Common Cold,107.0,65.0,129.0
+PT-0332,Kavya Gupta,30,Male,2025-08-12,Gastritis,129.0,69.0,102.0
+PT-0332,Kavya Gupta,30,Male,2025-09-09,Viral Fever,131.0,80.0,130.0
+PT-0333,Aarav More,48,Female,2025-01-05,Hypertension,161.0,100.0,77.0
+PT-0334,Manish Kulkarni,67,Female,2025-02-01,Viral Fever,135.0,67.0,132.0
+PT-0335,Aarav Khan,42,Female,2025-01-11,Type 2 Diabetes,130.0,76.0,209.0
+PT-0335,Aarav Khan,42,Female,2025-04-10,Type 2 Diabetes,108.0,74.0,256.0
+PT-0335,Aarav Khan,42,Female,2025-06-23,Type 2 Diabetes,,,320.0
+PT-0336,Neha Yadav,42,Male,2025-02-21,Hypertension,150.0,91.0,76.0
+PT-0336,Neha Yadav,42,Unknown,2025-04-09,Hypertension,146.0,101.0,126.0
+PT-0337,Manish More,28,Male,2025-06-24,Common Cold,138.0,86.0,120.0
+PT-0337,Manish More,28,Male,2025-09-02,Anaemia,106.0,82.0,107.0
+PT-0338,Kavya Mishra,43,Male,2025-03-22,Asthma,132.0,80.0,84.0
+PT-0338,Kavya Mishra,23,Male,2025-05-17,Asthma,128.0,78.0,90.0
+PT-0338,Kavya Mishra,23,Male,2025-07-13,Asthma,105.0,73.0,120.0
+PT-0338,Kavya Mishra,23,Male,2025-09-11,Asthma,114.0,69.0,101.0
+PT-0339,Meera Yadav,7,Male,2025-01-06,Viral Fever,120.0,77.0,
+PT-0339,Meera Yadav,7,Male,2025-03-11,Common Cold,133.0,74.0,100.0
+PT-0340,Pooja Kulkarni,32,Male,2025-09-28,Gastritis,128.0,85.0,131.0
+PT-0340,Pooja Kulkarni,32,Male,2025-11-25,Common Cold,105.0,66.0,
+PT-0341,Pooja Jadhav,33,Female,2025-11-22,Anaemia,116.0,72.0,121.0
+PT-0342,Kavya Kulkarni,60,Male,2025-05-13,Type 2 Diabetes,107.0,79.0,296.0
+PT-0342,Kavya Kulkarni,60,Male,2025-07-24,Type 2 Diabetes,136.0,87.0,239.0
+PT-0342,Kavya Kulkarni,60,Male,2025-09-12,Type 2 Diabetes,133.0,88.0,176.0
+PT-0343,Aarav Gupta,37,Male,2025-08-06,Asthma,103.0,78.0,105.0
+PT-0344,Arjun Shah,44,Female,2025-09-23,Type 2 Diabetes,,,262.0
+PT-0344,Arjun Shah,44,Female,2025-11-29,Type 2 Diabetes,108.0,80.0,183.0
+PT-0345,Manish Dubey,45,Female,2025-03-02,Viral Fever,123.0,83.0,77.0
+PT-0345,Manish Dubey,45,Female,2025-03-31,Viral Fever,131.0,65.0,84.0
+PT-0345,Manish Dubey,45,Female,2025-04-20,Hypertension,166.0,85.0,110.0
+PT-0345,Manish Dubey,45,Female,2025-05-12,Viral Fever,121.0,77.0,128.0
+PT-0346,Sneha More,37,Female,2025-12-08,Viral Fever,126.0,77.0,132.0
+PT-0347,Rahul Singh,71,Female,2025-06-20,Viral Fever,107.0,86.0,76.0
+PT-0348,Meera Sharma,48,Female,2025-10-01,Hypertension,137.0,100.0,96.0
+PT-0349,Manish Nair,44,Female,2025-02-20,Viral Fever,116.0,67.0,94.0
+PT-0350,Aarav Patil,46,Female,2025-01-30,Type 2 Diabetes,120.0,69.0,232.0
